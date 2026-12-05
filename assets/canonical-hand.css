@@ -1,0 +1,32 @@
+.canonical-page .hb-head { margin-bottom: 1rem; }
+.canonical-page h1 { font-size: clamp(1.4rem,4vw,2rem); line-height: 1.3; }
+.canonical-page .problem p { margin: .5em 0; }
+.canonical-page .problem figure { margin: 1em 0; }
+.canonical-page img { display: block; max-width: 100%; height: auto; }
+.canonical-page .problem .kice-source { margin-top: 1.2em; font-size: .9em; }
+.kice-condition, .kice-table { margin: .7em 0; overflow-x: auto; }
+.kice-condition { border: 1px solid #adb3bf; border-radius: 5px; padding: .5em .9em; }
+.kice-table table { border-collapse: collapse; margin: .3em auto; }
+.kice-table td { border: 1px solid #adb3bf; padding: .25em .5em; text-align: center; }
+.canonical-hand h2 { font-size: 1.2rem; margin: 0 0 .8rem; }
+.canonical-hand { color: #232220; line-height: 1.64; }
+.canonical-hand .blk { margin: 0 0 .55em; }
+.canonical-hand .blk.math { max-width: 100%; overflow-wrap: anywhere; }
+.canonical-hand .blk.math[data-ans] { padding: .16em 0; margin-top: .3em; font-weight: 550; }
+.canonical-hand .blk.math[data-ans] > .tex { border-bottom: 1.5px solid currentColor; }
+.canonical-hand .blk.graph { position: relative; margin: .7rem 0 1rem; max-width: 100%; }
+.canonical-hand .glab { position: absolute; white-space: nowrap; font-size: .86em; line-height: 1; }
+.canonical-hand .graph > svg { display: block; overflow: visible; }
+.canonical-hand .cases { display: flex; align-items: center; }
+.canonical-hand .cases .brace:after { content: "{"; font-size: 2rem; margin-inline: .12em; }
+.canonical-hand .cases td { padding: .12em .3em; }
+.canonical-hand .row { display: flex; gap: .8em; flex-wrap: wrap; }
+.canonical-hand .key-ink { background: linear-gradient(transparent 26%,#fff0a5 26% 85%,transparent 85%); border-radius: .35em; padding: .04em .16em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.canonical-hand .katex-html [data-op] { display: inline-block; transform: scaleY(var(--hs-op-height)); }
+.canonical-hand [data-op="int"] { --hs-op-height: 1.32; transform-origin: center 57%; }
+.canonical-hand [data-op="sum"] { --hs-op-height: 1.17; transform-origin: center 48%; }
+.canonical-hand [data-op="lim"] { --hs-op-height: 1.18; transform-origin: center bottom; }
+.canonical-hand .mfrac > .vlist-t > .vlist-r:first-child > .vlist > span:first-child [data-op="int"] { transform-origin: center top; translate: 0 .10em; }
+.canonical-hand .mfrac > .vlist-t > .vlist-r:first-child > .vlist > span:last-child [data-op="int"] { transform-origin: center bottom; translate: 0 -.10em; }
+.canonical-hand .tex:has(.katex-html [data-op]) > .katex { padding-block: .10em; }
+@media print { .canonical-page .top { display: none; } .canonical-hand .blk { break-inside: avoid; } }
