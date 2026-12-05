@@ -4272,14 +4272,6 @@
   "audit": "pass"
  },
  {
-  "href": "items/18313-67b6018f988f52c9.html",
-  "sourceHash": "b3f5e57ad3cbbe32cc8632720b8a0b5505ff5b1926f218d111439ce99ed57e98",
-  "boardId": "18313",
-  "edition": "KG-S27",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
   "href": "items/18318-7c72ec8a3bb05d3b.html",
   "sourceHash": "fdfe2436542914d82890215d0e3aab3dc81c0335bf800c797e7036aeda51bc44",
   "boardId": "18318",
@@ -11187,6 +11179,14 @@
   "href": "items/17136-ced64cf5d0ace524.html",
   "sourceHash": "1569bc9d95f51ca39c03c3b24a98c741953bf114426c62c51bd7701325fa474d",
   "boardId": "17136",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "items/18313-67b6018f988f52c9.html",
+  "sourceHash": "b3f5e57ad3cbbe32cc8632720b8a0b5505ff5b1926f218d111439ce99ed57e98",
+  "boardId": "18313",
   "edition": "KG-S27",
   "hadInteractiveGraph": false,
   "audit": "pass"
