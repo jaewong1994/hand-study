@@ -14591,8 +14591,11 @@
   "number": 30,
   "track": "확통",
   "sourceHash": "7dc81c9e4f879ed354575a2bd0faa58ad3b3d2c3b420cee7ff509638deba130d",
-  "contentHash": "330d585572c7d297e7faea7472634c303d742ff46087e37148989bd217ab270d",
-  "href": "items/17233-ea128b6879e40dba.html"
+  "contentHash": "7610bf91a2dc4eed156b8ef169759beb1fc008a0175e2810e7d23ebb903b1960",
+  "href": "items/17233-ea128b6879e40dba.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17023,
@@ -21290,9 +21293,9 @@
  },
  {
   "adminYear": 2020,
-  "contentHash": "65b29bc3ca15ea7f0c5299ce1baf226b6ce0c96977354e6d5260848476959dd0",
+  "contentHash": "5316d604f4588624bf7fd1676d5ee94a0ae898f470cfbcc15c535734a5739be6",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24715-3cc614d4c79aaf1e.html",
   "itemId": 24715,
   "month": 12,
@@ -21300,11 +21303,13 @@
   "sourceHash": "1c879d914197a2c5c8449d9312cc4052c2776805d1798ab958835d0e26ee348a",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 14번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "3bc5ff76200053cb4d8a0f6364d3b66beca0638afaea489c2a823eaaa5b47897",
+  "contentHash": "c667dc173bde123c3ae0c40348f64e184d4f8ad5a4e911bb3ff2473aac131d74",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24716-f2a9605eda14bd91.html",
@@ -21314,11 +21319,13 @@
   "sourceHash": "02121ca4973e858cd4db313edd4dbf90b0a325c4969cf46bdab461b453642f8a",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 15번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "0c0146d493f0da89eefb6548de169901863ccaaa6c6917e5e125e2e4ea56f38f",
+  "contentHash": "175e247ef3544379bdf4dc3a626c8a4077018693ddb3dd52614d9eddfee0a43e",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24717-cb997835a44ea7ba.html",
@@ -21328,11 +21335,13 @@
   "sourceHash": "94101444aa060d538bebd0d044d9d452c5b863344c83e7c8ae8b2ab5c7e8e080",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 16번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "e04d66248200b6d295b87aabea8904057f6ab3c1aa4045ab199188bebdaa6a78",
+  "contentHash": "8a2025566abe0fe679f7956c043a83488503a62822298e7e4f67a7a016d8a3e4",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24718-165e69ce4d275475.html",
@@ -21342,11 +21351,13 @@
   "sourceHash": "2959608f83e09ee1f31fee8075707cd6e7c57e1ef53f1e07aa6530562e80b467",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 17번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "0065789f42933ebad70ec81e57dc5ceb3e4b3722718d5657ea271c6eb9aa309d",
+  "contentHash": "8dd592e790078918683d63f26678034d60462abb6b24eb7670d624065d0e0eba",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24719-248b6caa12b6d707.html",
@@ -21356,11 +21367,13 @@
   "sourceHash": "94985d9d2767b591db69d88c35012d46a2a4e65ad08b388d04d27f6a6e0184b1",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 18번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "a407815a6b985bba000a832c1ae569c65f97a652de9ed49716f228b7fdbba809",
+  "contentHash": "0afd337cba1e97064fa4e3dd6888e7257c49339e1a6eb683795301baa51b5e22",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24720-fc1e3e6d20e2d231.html",
@@ -21370,13 +21383,15 @@
   "sourceHash": "c4faadbc7cafd4dc1a499e7b8b603e236712445a19dbc10145e90a84333f716b",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 19번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "cb58c7b71104b36eb83b6ec8d7492f4e6d2069714fa74021b5afcbca059c6a5a",
+  "contentHash": "51467892d9df0e75ab51e5d7da867ac2560603e8ed56c13cfefa654d5de3dd25",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24721-3382e6150ebc3c3e.html",
   "itemId": 24721,
   "month": 12,
@@ -21384,11 +21399,13 @@
   "sourceHash": "58d276bef892368cbe4da4dbc20fae8e13a8082af64e16666a9c7abca94f73fc",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 20번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "1e9f1999188aec7a40d0f512cfc9d6aac527d09a2c00ec353f45e4e06ebb1d0a",
+  "contentHash": "aa14cfcf512efb106db9fd0dde4a59140069647cd1800a3d0c55c31388c9638c",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24722-d36547b7dd6702a0.html",
@@ -21398,11 +21415,13 @@
   "sourceHash": "89b37850a48c6c2c8dd6f3aca7ac75a9a89c847778a1746292ce3f94ef355775",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 21번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "ed02dbc3bfd6b25fd6b9527c8a46668220ce0f0fc30f9be99b97145b9e7b5a8f",
+  "contentHash": "79815dd4a2a7849d47c018dfb3a8a7a66220302053aaf02a82848b67fe92bb73",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24727-87bf40c4f0d5e98c.html",
@@ -21412,11 +21431,13 @@
   "sourceHash": "96ac46d4312a692599c15d7ff52fcb316838ea90dadf1493199df4e87b0576fd",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 26번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "e1544b38bf91192ce047f505b124d23a0faf6886358344b95b3d4b6e76bdf8ee",
+  "contentHash": "b27856ddc209e35478c24e8f14949cf15db81e1048cd0e371987f8cf0d80ae3e",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24728-e2c204d791c8d72f.html",
@@ -21426,11 +21447,13 @@
   "sourceHash": "36f1b602d68b9697935f9ef5395974bf98581e0ce5a394d9a6921a50f2d60a64",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 27번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "8c536dfbd38b3d2b6c650c8c579212074b95aa593bfc87b407c945a788f7f485",
+  "contentHash": "2a1ea94d30e67cd92a3b07d3ed7aeda0b9111be58014f1382022caa38c8a0d33",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24729-ac08d918ab244fb5.html",
@@ -21440,11 +21463,13 @@
   "sourceHash": "7071ab134ae4526603201346aebfe9300deebe208a83525d6047dd81bbd4a7ac",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 28번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "30dd3694db550ec93d1199da654bb96f8196f9c716cb31e35f0a51f148dbd80c",
+  "contentHash": "b0471ea2efa2afe13a344cf9fc8c22a0d465e1958d43c445a30172121d2f24ab",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24730-8e1ac9243023931f.html",
@@ -21454,13 +21479,15 @@
   "sourceHash": "b06bf5a0b2fb0bec6bf09396e3e3e9b45788b8b282b2f6687b6e40c598275f2a",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 29번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "2a08c037364a38cf78d08bb0104b8a76c5681b1969fce94636b70462e6806669",
+  "contentHash": "b76bcbb84b41a6fd4e6244d8e6eefb7789040e5e1c061710bbac97ec9476811c",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24731-15f7b769a78021d2.html",
   "itemId": 24731,
   "month": 12,
@@ -21468,11 +21495,13 @@
   "sourceHash": "8d8127817fef8a093964b78d65518ca0c16c7c4ec2f64d63a2cc62d9fbc44e4e",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 가형 · 30번",
-  "track": "가형"
+  "track": "가형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "30809c4d7c3b38fd0a67e2f554487be4f05d94e2065421a7e3926b2ffa960b16",
+  "contentHash": "f6ecd70188c8f5159604c96c5e2b80d8d86d132a0d49d108da446aca1148564a",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24745-0029b7250d0002d7.html",
@@ -21482,11 +21511,13 @@
   "sourceHash": "926129ff812fb101f01d64bef0ddbc5d341fe8baa0e370f2404e0ffdeed0e3cc",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 나형 · 14번",
-  "track": "나형"
+  "track": "나형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "d5dea1b98a2f95d9f1958f41ab42d0bca9f3184535bffa892525975d269abe79",
+  "contentHash": "0c8356d2a3b56fad7f4a8d421cea7aff6343ae68d890460cd333c1231ee920ce",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24746-d3ac91992aa4d84c.html",
@@ -21496,13 +21527,15 @@
   "sourceHash": "d7884b516babf72ab32827114a08e45007d8c75909f0453a238da64cb0387d74",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 나형 · 15번",
-  "track": "나형"
+  "track": "나형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "6c68b42e5f0beeca1992ef0586d0b9e7195a99f3664bf40de3f37abda5455583",
+  "contentHash": "95992945c791ecdf378f99f0c4e9a21d8cc0df96b530e93ff89fe52da0776b24",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24747-3eeed96e3265030f.html",
   "itemId": 24747,
   "month": 12,
@@ -21510,11 +21543,13 @@
   "sourceHash": "fa08a50924366933019f73903dd74699d1d702f62f4f63bae731a92434e404f4",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 나형 · 16번",
-  "track": "나형"
+  "track": "나형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "fc28e21b7470e5d8c200fc42f73132c9f70cd28cf2e1cd92a8f6ee55a8ff6081",
+  "contentHash": "243eb863c775c82fd1cf45a1b4170fc8414ed24ee02ef2d8af19ca2d6bb8b918",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24748-46dc2fde779868fa.html",
@@ -21524,13 +21559,15 @@
   "sourceHash": "d10e6861a1075c9648eb270554d54a990fae1d226dbfe3ed033368e33ea17b31",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 나형 · 17번",
-  "track": "나형"
+  "track": "나형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
-  "contentHash": "5f11be4d8efd7878ee5826b2786bd7b7f0c4ade29733e71c6309a4666a2d3b0b",
+  "contentHash": "d4a7e4f76edc7d6bbaab009f5944e1e81b36e966a40cfbf4b93374d6b5163055",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24749-8ff11457397eb263.html",
   "itemId": 24749,
   "month": 12,
@@ -21538,7 +21575,9 @@
   "sourceHash": "44c4b443b8b8f299f7f41c885d034b9189e7b71f54382857dd019a9d8a255d00",
   "sourceKind": "csat",
   "sourceLabel": "2020년 시행 수능 · 2021학년도 · 나형 · 18번",
-  "track": "나형"
+  "track": "나형",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2020,
