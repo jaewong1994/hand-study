@@ -13760,8 +13760,11 @@
   "number": 9,
   "track": "기하",
   "sourceHash": "7ebca03ad79fc7a1c79f60d3dc2a7112bf9e9c339ead347be57e557d3e571ae8",
-  "contentHash": "22f1ce145decc2f96793f673174d43606d558ae616ad4f1b06b5ac89443b0ccd",
-  "href": "items/17185-386db21c39e715e6.html"
+  "contentHash": "25e725969ebaab9df148b94dd1a2e91bd28566a270c586574cb730b9923486c8",
+  "href": "items/17185-386db21c39e715e6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 17186,
@@ -13772,8 +13775,11 @@
   "number": 10,
   "track": "기하",
   "sourceHash": "ff5a8034dd8b8401e45554dccd5a664aea29fbe63b2580917684fe669de70e38",
-  "contentHash": "21ae1bc1171f26adbbf7a06b9c5874e4dd878443d30484bfe392e2e07edcd564",
-  "href": "items/17186-eb513a0564af9fe4.html"
+  "contentHash": "e97d8666826be9793dbf1b67df927bab393c347b3ecbd0da437eea862f5c68ef",
+  "href": "items/17186-eb513a0564af9fe4.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17187,
@@ -13784,8 +13790,11 @@
   "number": 11,
   "track": "기하",
   "sourceHash": "ef153829abffe06b707e2e66dc91ba360e7dd942f03e8ec0e167da5a9f23d323",
-  "contentHash": "ebda68a5bfd69db09d1a92f913c76bb03de0b4f84f549a73f7ad46f00dadb3f3",
-  "href": "items/17187-41ab092fcae1c8ec.html"
+  "contentHash": "bfef135f5eb866b1b353d93d17d1f8250360c891a849bd8e11954f6fcd290fd8",
+  "href": "items/17187-41ab092fcae1c8ec.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17188,
@@ -21579,9 +21588,9 @@
  },
  {
   "adminYear": 2021,
-  "contentHash": "7af2df1c2f23cc8dde71f1e9fb4a33c0a33a451f60fd16eb8f4acbc3258b766c",
+  "contentHash": "efaa394cdc420ac7914af08edbe12c3eacfe26e4f7512980d8bc82ba135d0415",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24773-b1ae44e1f9aeb3bd.html",
   "itemId": 24773,
   "month": 11,
@@ -21589,11 +21598,13 @@
   "sourceHash": "0c4eab5c154589c4cccf116aa0c3d89567c49573c4f9083e1c312a47aa458878",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 12번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "700ccd2348aa4d71a352893b5413fd6ee58c1abf51a446c7507a27ab822cf7be",
+  "contentHash": "e9723a35411270bc56fe044a88efcde38e27822d0ab2ab6f531bafe5200ce7fe",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24774-9bdf76f6eb48a33a.html",
@@ -21603,11 +21614,13 @@
   "sourceHash": "0218bd4077e5f2ff79433e3c8a62194abce977fd8e18a59f885b7359b929da93",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 13번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "aa1d9e07814539a3166813b61d1c39022052d9da918687bf1cca073853c9920b",
+  "contentHash": "f7917b8eca62824b5179a7f305dc43494e59f82b86c50c740b6fe62a11a49340",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24775-b508158abd7fd189.html",
@@ -21617,11 +21630,13 @@
   "sourceHash": "c3088abe7b10acc5fb7bd0e7ff58c806b1d53c77c75127e16775a9727cba1f16",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 14번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "0c0a134223391b047f4b730d4975dcce9c660f0eed686cda6f6f795fa03fd898",
+  "contentHash": "63aec613ff2701654331b7bdd63493c616edcf8a0849ec6efb00bfc9bde25365",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24776-ab19251b807f6272.html",
@@ -21631,11 +21646,13 @@
   "sourceHash": "770f4e64433ba102c926c49f9019ce9c3f3acb661e41a44eb013e627d0c4017d",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 15번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "99624e1b62a468df19d0a841288d5d29acec541e13f3bb4e4582251966d5044a",
+  "contentHash": "59d1f19ffcdc1babe445befbf15318ddad9ebe4d87a368c959be4818393047c0",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24781-92b3582e36bdaf46.html",
@@ -21645,11 +21662,13 @@
   "sourceHash": "3446c47481e25cef0facfce08223fe18d49f8c0cdb8add5e0291c62a8085e92d",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 20번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "41ff1f66476c8f4ee29a042892b8a37bdb24391edec26f990e735c9c6846ef26",
+  "contentHash": "a7959f8ffd7ba84bce7a80be7c0180bfa8fed8c5436e8cc5efb29c90e8ac3fd7",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24782-1e9c309b86c86376.html",
@@ -21659,13 +21678,15 @@
   "sourceHash": "cd1f987fd23be58ceaba8943116b928697b35b310f5cdcca4a3cfa4d9c438472",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 21번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "a4165964f996e8579a8e89a2a6e588509c9f8ff0a46bcb446d2abc8b8c3a2276",
+  "contentHash": "5c68d3363d071bdf7082601cf884c769259c46a1a293ba4c4df7500647d942b8",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24783-7bf033527c1b90be.html",
   "itemId": 24783,
   "month": 11,
@@ -21673,11 +21694,13 @@
   "sourceHash": "0b8292527283c60c9e50af0e7e56855202094fdc0ef259c7152b20fb958e85fe",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 공통 · 22번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "3532441982406ee4b7ecc51c37ae0f7b0c6c747e0bcae3d9d30dc23448f73ade",
+  "contentHash": "d3e8f3919ff550333a18a719f810e87a55f96752b8f466223c59c4f87ef6b9cc",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24789-e6207c1474bf43df.html",
@@ -21687,13 +21710,15 @@
   "sourceHash": "f5ef6e25c3d3f32425dc887ee946cb71aa200301f0ecbfff6105a5d108741688",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 기하 · 28번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "c652f375cd1b0f8849076f92338bfe6e1920b21ca6026770d7d0ad237bf2f62f",
+  "contentHash": "677af42c1387e2627687db9133806fa8dd7ac85dcd59e2d9fb4200eed0ce5fc5",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24790-41aca27f6e7176e3.html",
   "itemId": 24790,
   "month": 11,
@@ -21701,13 +21726,15 @@
   "sourceHash": "ade96e5dabd962995990f27d27307e3eba34b6edecbb5fdf0105449ab6f4d266",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 기하 · 29번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "8fcf3c8a8669291a860567effc28e7cfc9c326151f8b509e404479319556066c",
+  "contentHash": "3cd3a504644b8aac69b006a3b3355adeb3881600981da34a05ddb8748273ae01",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24791-c9535ed3e27798e4.html",
   "itemId": 24791,
   "month": 11,
@@ -21715,13 +21742,15 @@
   "sourceHash": "e9f04ee9bcf4b12a721a6fea97f192c96fd73b6e8d51e750675ad81aba746e42",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 기하 · 30번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "7a2150aa4ab30f027d6435b46850ff1ac05ba015dbf542932705afdc76ba196e",
+  "contentHash": "9e6aa63a24fd1516937a519d8d145bce8a6b49b74180f2ec614181ed24f77896",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24797-9c97f5bcf3879e9b.html",
   "itemId": 24797,
   "month": 11,
@@ -21729,11 +21758,13 @@
   "sourceHash": "9c144fbb78349748aaafd7437eebba1aec5630c01574a73d28a49ab27ae3ba72",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 미적분 · 28번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "cbe36431caf222d7a02eda2cee22efaa9587018abef44f1054ccbb7c0b245385",
+  "contentHash": "bb54b64bda695b0e4ee38579fae574a1698739b11ea33dae976ed267a6e14a46",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24798-643e410d6dde4e3b.html",
@@ -21743,11 +21774,13 @@
   "sourceHash": "8013818c39eb4c01f5127cd326287eb0dce7bb0583ec5fe41d83be8fb3cbc616",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 미적분 · 29번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "8e05d88909031f709b7143cc7fde34bc3dcd641ee9db160d9c631a3d95c9ef3a",
+  "contentHash": "c67596370d9d585eaf5eaa82ad12de0b53f5a4fe36c82d51ecf0f4ccd0ee7bbe",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24799-1f443467c3cf5c8e.html",
@@ -21757,11 +21790,13 @@
   "sourceHash": "d7c2feb32c8347813597c3f84beaca45889c535badbe015597fe454a35ecf8a3",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 미적분 · 30번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "dca29ff57d430035cbfd7a13e725eb90a7ccd68bf920cada9a37409d0ce441db",
+  "contentHash": "c4264b225823318f276a4bd65f462498f92da95b3921a38844b21dba78da832b",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24805-defd5a91a3d871f2.html",
@@ -21771,11 +21806,13 @@
   "sourceHash": "66ef46ba38926578ddb9a26260e1910b8f6e8192c69918fc7c5f9a7c57a3604d",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 확률과 통계 · 28번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "dc871ca042c4566a80f06772cea3b3342bf77525f8fe13197b8185e7fab869fe",
+  "contentHash": "7155b59121330d28da1cec1497e425cc7a80a23a7f3f080b71e6045642757010",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24806-d9b7135f43b4ca3b.html",
@@ -21785,11 +21822,13 @@
   "sourceHash": "041cf1ceb20948e7d79387e19a2fbe1b925a708937d93ab3a51c8f7d44c7b7b8",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 확률과 통계 · 29번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2021,
-  "contentHash": "eddd99f8118d32a197af6734ccb6f3314c50419e1e449053bcf1ff560db22523",
+  "contentHash": "c5848309685371be8d881319e45506c607948db808bdabb3de5d52725235026c",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24807-8d2d419eb9484ea3.html",
@@ -21799,7 +21838,9 @@
   "sourceHash": "bf8b85c2b383edb3f2ec5ab1ba37497f77481591f03bf2f0e7de295edcaa861d",
   "sourceKind": "csat",
   "sourceLabel": "2021년 시행 수능 · 2022학년도 · 확률과 통계 · 30번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
