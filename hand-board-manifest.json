@@ -3591,111 +3591,6 @@
   "audit": "pass"
  },
  {
-  "boardId": "ebsi-2026-g3-03-common-q11",
-  "href": "external-items/ebsi-2026-g3-03-common-q11-1be386c8e21cb03a.html",
-  "sourceHash": "483ff123537c5abcb85d8f71dd509adc644d00ea04cd680fc11c0242649a8bf3",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-03-common-q13",
-  "href": "external-items/ebsi-2026-g3-03-common-q13-9f855e1efb2ca90f.html",
-  "sourceHash": "81bbe08b53249dc357cdb6433d93d977b7147c5e81038f35d48059378e557ecc",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-03-common-q15",
-  "href": "external-items/ebsi-2026-g3-03-common-q15-5484f57161e6dae3.html",
-  "sourceHash": "c83facfcf96584517fe482f334e8c926fa9d68557d006ecdc40706c795e78723",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-03-common-q21",
-  "href": "external-items/ebsi-2026-g3-03-common-q21-9bb575254041866c.html",
-  "sourceHash": "a5b92de41be71b621be2082e3a710e7d3394b79a4d41364c07886b64c6c15d0e",
-  "hadInteractiveGraph": false,
-  "audit": "revise"
- },
- {
-  "boardId": "ebsi-2026-g3-03-common-q9",
-  "href": "external-items/ebsi-2026-g3-03-common-q9-540665c587edf527.html",
-  "sourceHash": "6106d86c69c7513590202b11fca9ce700ee9b0fbc1c06b2997096f3dc94156fc",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-05-common-q12",
-  "href": "external-items/ebsi-2026-g3-05-common-q12-a5b26e7f7e136ee3.html",
-  "sourceHash": "059692aa930a13ed026fba29d5dec32eaee37a3322334033a4ad2c7367dd91f6",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-05-common-q13",
-  "href": "external-items/ebsi-2026-g3-05-common-q13-8332fcdd16a6e276.html",
-  "sourceHash": "543f070ea89de5704565db91ce23f5107e96fe5f4923832fffcd3b3a60111eef",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-05-common-q15",
-  "href": "external-items/ebsi-2026-g3-05-common-q15-0e91c711d4af9bc5.html",
-  "sourceHash": "bab81cc0ea1d0c9d1a4f48a56755b8871a8f079f401042d8a52a5b0b94fe7967",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-05-common-q21",
-  "href": "external-items/ebsi-2026-g3-05-common-q21-acb0e6b5153c34f0.html",
-  "sourceHash": "7e3a810ad005661d653bbeee9926a0a66b3b00a0cb10db6b26c1dea877f8f94e",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-05-common-q9",
-  "href": "external-items/ebsi-2026-g3-05-common-q9-0f87dda366ec543a.html",
-  "sourceHash": "d5c49cbf504fa2fece6d6507527b562d36f12e88e2f8aed15e94301fae3709d1",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-07-common-q11",
-  "href": "external-items/ebsi-2026-g3-07-common-q11-aa75852c30b50d84.html",
-  "sourceHash": "41c39a0822c362c467c42c6e5c07c978151bbfe09cba21a59edbcda6bb13afa6",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-07-common-q13",
-  "href": "external-items/ebsi-2026-g3-07-common-q13-4bb64326cf772b0d.html",
-  "sourceHash": "69077010564e809f122d44eeabfc829f2e9d62a720ceda95bd0ae00db3b3248c",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-07-common-q15",
-  "href": "external-items/ebsi-2026-g3-07-common-q15-589aa0630f0725fa.html",
-  "sourceHash": "595ee137ce23b5dc6d5f7df5046399a1242f972c4d81809dacd6168d7b9fe5f5",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-07-common-q21",
-  "href": "external-items/ebsi-2026-g3-07-common-q21-02f8b7a81cecf8d2.html",
-  "sourceHash": "fcf51b3ed5704302af0a311b06615ae0dadc4819660460bd106a92a76c7c6234",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "boardId": "ebsi-2026-g3-07-common-q9",
-  "href": "external-items/ebsi-2026-g3-07-common-q9-57c3ecc5dceb67c1.html",
-  "sourceHash": "04ffc9778ba672df78f2b8d6753dd4c08e0662278afa96fe56087d1ae8abbcc2",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
   "boardId": "11648",
   "href": "items/11648-ac3af83679c0bae3.html",
   "sourceHash": "c382fb3b1110f2c9fc830da2b153997aae1b818592d666cd2bb152604049491f",
@@ -9366,6 +9261,462 @@
   "href": "items/16579-7b9fb155d01ae689.html",
   "sourceHash": "90b0e95a27fe9f74645860881afe74488f05bda8e0866501da17ed9a91372794",
   "boardId": "16579",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q9-57c3ecc5dceb67c1.html",
+  "sourceHash": "04ffc9778ba672df78f2b8d6753dd4c08e0662278afa96fe56087d1ae8abbcc2",
+  "boardId": "ebsi-2026-g3-07-common-q9",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q10-e107f7545f9421d4.html",
+  "sourceHash": "7b4aa980eb9119e2b7477ceac07cda9e29a712ee98cbcedc376993808fb874de",
+  "boardId": "ebsi-2026-g3-07-common-q10",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q11-aa75852c30b50d84.html",
+  "sourceHash": "41c39a0822c362c467c42c6e5c07c978151bbfe09cba21a59edbcda6bb13afa6",
+  "boardId": "ebsi-2026-g3-07-common-q11",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q12-920c505104cf0b64.html",
+  "sourceHash": "9dd66b9387b89a01f97a9280549dfcc4c6bbc1d5a519c739445942750ee5bf96",
+  "boardId": "ebsi-2026-g3-07-common-q12",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q13-4bb64326cf772b0d.html",
+  "sourceHash": "69077010564e809f122d44eeabfc829f2e9d62a720ceda95bd0ae00db3b3248c",
+  "boardId": "ebsi-2026-g3-07-common-q13",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q14-6234ed144c956942.html",
+  "sourceHash": "ba61c1567188b6236be56d29042b775ec14f5f719b0c041bb7e9391a78c363e7",
+  "boardId": "ebsi-2026-g3-07-common-q14",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q15-589aa0630f0725fa.html",
+  "sourceHash": "595ee137ce23b5dc6d5f7df5046399a1242f972c4d81809dacd6168d7b9fe5f5",
+  "boardId": "ebsi-2026-g3-07-common-q15",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q20-32b3ed4e56b556e0.html",
+  "sourceHash": "da80070cd88b0e3cea7f7e5c9f56752fcfdfc3565cea899239c281dedd6f270b",
+  "boardId": "ebsi-2026-g3-07-common-q20",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q21-02f8b7a81cecf8d2.html",
+  "sourceHash": "fcf51b3ed5704302af0a311b06615ae0dadc4819660460bd106a92a76c7c6234",
+  "boardId": "ebsi-2026-g3-07-common-q21",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-common-q22-fba918146ffb1272.html",
+  "sourceHash": "5c1d89ceb3be5dcee9b3775b5287a13bf8bd6646a264efd3addcd4cb2aa96c89",
+  "boardId": "ebsi-2026-g3-07-common-q22",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-geometry-q28-36269bfa5890a69b.html",
+  "sourceHash": "ef492af39e767a623dff1110757cb12074c2cfda8a1ff7de223017e6edc28314",
+  "boardId": "ebsi-2026-g3-07-geometry-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-geometry-q29-8d2ef2c12e582b3d.html",
+  "sourceHash": "ae5118fe02dce192ff76ddf3a26fdf2bb2a7efa5121ca64b3ecd8b5bce2486e4",
+  "boardId": "ebsi-2026-g3-07-geometry-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-geometry-q30-d7d4dc00d28c5aa6.html",
+  "sourceHash": "4b011b065b0507bd49d74649f742463174190ea96fd253c54bd7508bfb4fa538",
+  "boardId": "ebsi-2026-g3-07-geometry-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-calculus-q28-a9cab42826b3480c.html",
+  "sourceHash": "ea1833a8b8cd025417cda3f096c5086cf3fb3a2d086620a9dd53f2ff5b5c01bc",
+  "boardId": "ebsi-2026-g3-07-calculus-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-calculus-q29-5926a5d8bc914c15.html",
+  "sourceHash": "80574fde81a50e540817f5381945d8ee156cde1c6b2bff026316f4540e0b02f6",
+  "boardId": "ebsi-2026-g3-07-calculus-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-calculus-q30-5e8454c55f2d3e92.html",
+  "sourceHash": "e0e1a952a8893d1950cca8c90608e875d1d42bce7cf6cc1e05e18febbc23936a",
+  "boardId": "ebsi-2026-g3-07-calculus-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-probability-statistics-q28-1a53db9578688765.html",
+  "sourceHash": "dd01e2dadf06c8b254c320238361dedc6b5cd85887ff912f1252ca28947b8fd3",
+  "boardId": "ebsi-2026-g3-07-probability-statistics-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-probability-statistics-q29-9bae9fc1d65031f9.html",
+  "sourceHash": "b7572e8a1a08f63f5e553fe275776bdcf86dc4c75af083798b2fa969ff969e54",
+  "boardId": "ebsi-2026-g3-07-probability-statistics-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-07-probability-statistics-q30-0613cded9b3fbd12.html",
+  "sourceHash": "d0e5df651697c536d77d0fe19f839590748f6201861fc01f8f208219e012785f",
+  "boardId": "ebsi-2026-g3-07-probability-statistics-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q9-0f87dda366ec543a.html",
+  "sourceHash": "d5c49cbf504fa2fece6d6507527b562d36f12e88e2f8aed15e94301fae3709d1",
+  "boardId": "ebsi-2026-g3-05-common-q9",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q10-6c0bf31464b54d28.html",
+  "sourceHash": "76efb7c1fed4be1b3978a4c8810ce5a366372ea008104695de786cbf8f5fc9a4",
+  "boardId": "ebsi-2026-g3-05-common-q10",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q11-7d4859a4fca0431c.html",
+  "sourceHash": "280ded872a9da2c82520b35d4f1526db0485ff90fa78de469882b73f58cadd38",
+  "boardId": "ebsi-2026-g3-05-common-q11",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q12-a5b26e7f7e136ee3.html",
+  "sourceHash": "059692aa930a13ed026fba29d5dec32eaee37a3322334033a4ad2c7367dd91f6",
+  "boardId": "ebsi-2026-g3-05-common-q12",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q13-8332fcdd16a6e276.html",
+  "sourceHash": "543f070ea89de5704565db91ce23f5107e96fe5f4923832fffcd3b3a60111eef",
+  "boardId": "ebsi-2026-g3-05-common-q13",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q14-f4e5127ee197da37.html",
+  "sourceHash": "60446f4902285b838e45cab52b41993ea85ea0a92898a0ff17e074d2d1491ae7",
+  "boardId": "ebsi-2026-g3-05-common-q14",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q15-0e91c711d4af9bc5.html",
+  "sourceHash": "bab81cc0ea1d0c9d1a4f48a56755b8871a8f079f401042d8a52a5b0b94fe7967",
+  "boardId": "ebsi-2026-g3-05-common-q15",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q20-45ed933e4d51266d.html",
+  "sourceHash": "0c8bb72daa32b9c0e612e79133b81ebcf936e39624a14c5de0f4211c707c6baf",
+  "boardId": "ebsi-2026-g3-05-common-q20",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q21-acb0e6b5153c34f0.html",
+  "sourceHash": "7e3a810ad005661d653bbeee9926a0a66b3b00a0cb10db6b26c1dea877f8f94e",
+  "boardId": "ebsi-2026-g3-05-common-q21",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-common-q22-5e649383ea9cbf91.html",
+  "sourceHash": "10399be3a926584f8841d7005cc6ba27e521a708d10db33d7ee8df618de8f88c",
+  "boardId": "ebsi-2026-g3-05-common-q22",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-geometry-q28-53270609d2d40312.html",
+  "sourceHash": "30ac54f24b4538cd4a03c841e3631a93d031102ed4b56cef3014966265c29f7a",
+  "boardId": "ebsi-2026-g3-05-geometry-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-geometry-q29-dd4600791d09dbaf.html",
+  "sourceHash": "dd581ecc4951dc35f48d7c9ec816391f61fa007b8d368b8f70eb4437ff7d8d39",
+  "boardId": "ebsi-2026-g3-05-geometry-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-geometry-q30-a1565c2a67073256.html",
+  "sourceHash": "050431f611355fd946279e685c9d34c636f238950fc728bc95dda65f65744ded",
+  "boardId": "ebsi-2026-g3-05-geometry-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-calculus-q28-9bfabdd70541c42e.html",
+  "sourceHash": "0ae025742c041604c0f60fd31a866f21a69ad71140e56a8a7f327021e3445984",
+  "boardId": "ebsi-2026-g3-05-calculus-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-calculus-q29-2c5d9c29aae91a1c.html",
+  "sourceHash": "b8bc58f689777bcca58cceec58c69aa4e220f9ededaf0bd831987fccb9deb4a7",
+  "boardId": "ebsi-2026-g3-05-calculus-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-calculus-q30-9aaa311dc3e380bf.html",
+  "sourceHash": "5047c87a26ba0c9e93d0dd3d04ffcdf1b8d60faf4ab9ea2ef8c6115e0aa52bbf",
+  "boardId": "ebsi-2026-g3-05-calculus-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-probability-statistics-q28-931b89826df633e3.html",
+  "sourceHash": "55dd67124dafc127f65598e909ae21d4efbd0e9a33061532607d32d101c0c686",
+  "boardId": "ebsi-2026-g3-05-probability-statistics-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-probability-statistics-q29-9ef7e6b5cfc8e9e5.html",
+  "sourceHash": "fb7f8ed05da43a471bc45c35c9bea658f277eaca3c1004d7820594b81b6771d0",
+  "boardId": "ebsi-2026-g3-05-probability-statistics-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-05-probability-statistics-q30-d17115e261c8abcc.html",
+  "sourceHash": "eecfe09f23f3d409725c494c8eed9220bcf9a6e3e09f7633d9ad14684efecc12",
+  "boardId": "ebsi-2026-g3-05-probability-statistics-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q9-540665c587edf527.html",
+  "sourceHash": "6106d86c69c7513590202b11fca9ce700ee9b0fbc1c06b2997096f3dc94156fc",
+  "boardId": "ebsi-2026-g3-03-common-q9",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q10-210e435472999ae9.html",
+  "sourceHash": "37804a8ab61df7217579f9e7903d8ea3f76e6cc3394f1a68a94b92b02b4837e7",
+  "boardId": "ebsi-2026-g3-03-common-q10",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q11-1be386c8e21cb03a.html",
+  "sourceHash": "483ff123537c5abcb85d8f71dd509adc644d00ea04cd680fc11c0242649a8bf3",
+  "boardId": "ebsi-2026-g3-03-common-q11",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q12-2b62193eb097a301.html",
+  "sourceHash": "9faa2009f9198b395a97a8c9b149f41965db862653a4034fa79708eaeb36ee13",
+  "boardId": "ebsi-2026-g3-03-common-q12",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q13-9f855e1efb2ca90f.html",
+  "sourceHash": "81bbe08b53249dc357cdb6433d93d977b7147c5e81038f35d48059378e557ecc",
+  "boardId": "ebsi-2026-g3-03-common-q13",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q14-310cec621815c7e0.html",
+  "sourceHash": "1a458c3310b87622b85b04ba96149ef5035d68b9201818a6c2f26fbcc28f3008",
+  "boardId": "ebsi-2026-g3-03-common-q14",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q15-5484f57161e6dae3.html",
+  "sourceHash": "c83facfcf96584517fe482f334e8c926fa9d68557d006ecdc40706c795e78723",
+  "boardId": "ebsi-2026-g3-03-common-q15",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q20-bd1922ddbc89d78a.html",
+  "sourceHash": "afd770d89828fa5abb09b21787c88a5c519e3402df8b7ad95aa2ae360bd46111",
+  "boardId": "ebsi-2026-g3-03-common-q20",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q21-9bb575254041866c.html",
+  "sourceHash": "a5b92de41be71b621be2082e3a710e7d3394b79a4d41364c07886b64c6c15d0e",
+  "boardId": "ebsi-2026-g3-03-common-q21",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-common-q22-c57bd94f1b5fe655.html",
+  "sourceHash": "f08c1e23ed4c473e0d6f2afcf4811e35c42b74596aae1e31cc6e4ff615d815e0",
+  "boardId": "ebsi-2026-g3-03-common-q22",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-geometry-q28-14e18a943e009bcc.html",
+  "sourceHash": "2eb96f54a4d0f50f6f7294249015329b83e3e8fb25670064dbdfa0171faadcd1",
+  "boardId": "ebsi-2026-g3-03-geometry-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-geometry-q29-b282441d905c579c.html",
+  "sourceHash": "6f081f3ac798d536adf50383c70841a373f3ded38503f027a23a5b9dcc25f689",
+  "boardId": "ebsi-2026-g3-03-geometry-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-geometry-q30-8a89f669f1e436a4.html",
+  "sourceHash": "eee23074e3cc98447e954ea9a9ac7fb62f9b2f334e9b8d7bcc428e9deb2666ed",
+  "boardId": "ebsi-2026-g3-03-geometry-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-calculus-q28-efe6b05b12805ee1.html",
+  "sourceHash": "956d731ecf762af02a7db527ce7ca5a7873a2990652dcf2a42850527e6b20872",
+  "boardId": "ebsi-2026-g3-03-calculus-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-calculus-q29-983549db44b4a4dc.html",
+  "sourceHash": "1039392a6a1af856f85400d3bd983cdb1115320fcbd1650d77b7bbc806314770",
+  "boardId": "ebsi-2026-g3-03-calculus-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-calculus-q30-01fc29b3d915e192.html",
+  "sourceHash": "19f09da89329cbe2bd81574bb9e36d5bee1e05b2902d6580c50ce0ad032b1ea5",
+  "boardId": "ebsi-2026-g3-03-calculus-q30",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-probability-statistics-q28-ff3a9cc17cf1f699.html",
+  "sourceHash": "d1d6ee69e5104f66c2473e73c1709e0766702e30ab20df13baca3c101013f2cb",
+  "boardId": "ebsi-2026-g3-03-probability-statistics-q28",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-probability-statistics-q29-8b54eb0d99650519.html",
+  "sourceHash": "7895a3870e92420b627c99aec23b046d44f828c19d92c226b715a8144d2072b9",
+  "boardId": "ebsi-2026-g3-03-probability-statistics-q29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "external-items/ebsi-2026-g3-03-probability-statistics-q30-350b7a631ae9ce2e.html",
+  "sourceHash": "71ee28675f33d6711a5b3808dadf67054cca23098fe6ee4b182f0b5339282007",
+  "boardId": "ebsi-2026-g3-03-probability-statistics-q30",
   "edition": "KG-S27",
   "hadInteractiveGraph": false,
   "audit": "pass"
