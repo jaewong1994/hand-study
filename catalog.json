@@ -22091,7 +22091,7 @@
  },
  {
   "adminYear": 2025,
-  "contentHash": "f84d039115bbc17ea2711f798a7972b724f6b45eb1406ffa005e29d0a19afea8",
+  "contentHash": "8d1764a9979783eaf498f1cdd907629f468df7ffa8188b22f46c6a2d2823daa7",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24954-28a7e01f9e8dde7f.html",
@@ -22101,13 +22101,15 @@
   "sourceHash": "ad82ac1ff76ad3634491a94f8f2f285c9e8bf05e4fd4d6223693e20ca0fb99ed",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 9번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "a82601c5479449a49cce91648e91d9815b0615f6537cfe96adbbaa60f35f8f39",
+  "contentHash": "5d4598e15a8f9ee06dfdbc04e07e53f88ebf7298f574208ed044ec6ab6e69ebf",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24955-72318b7d521b12a0.html",
   "itemId": 24955,
   "month": 11,
@@ -22115,13 +22117,15 @@
   "sourceHash": "765833b66c3a31e64c793dbdcf7deda464194b012439ed935a82abca9d13481b",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 10번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "c624d982cc05e69ec5243a3a7e6ec5f02e6fc548bdf8dd2a6fa3e3108bd12397",
+  "contentHash": "8d312b25c605505fa4a52d5423d27be41c0bfe4430871553ba4894998864f6f3",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24956-f3db84f1688561b8.html",
   "itemId": 24956,
   "month": 11,
@@ -22129,11 +22133,13 @@
   "sourceHash": "d2ad81b57e94550212afa992cd74500bf083a66a62b3d3c4cc3a8483e56012bf",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 11번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "c0846a87321e289cac9bea2c6a7abfb51760a6214e6ad56f3a0b59c78343e49b",
+  "contentHash": "c4e704b667a0fdc663aa56cc16dd71dc5bc3d2673108eaa5f9acfb5309539fd9",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24957-e84d65afc41ab6a8.html",
@@ -22143,13 +22149,15 @@
   "sourceHash": "9276b3e6beeee085c292b0d06e28dd69b22a23094429f6214e792b8cd2094859",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 12번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "81f1d9427f7e2424965d27482e9bfee0b908d87cdbefb76f5e1d8578c7a9e1b6",
+  "contentHash": "48c4b3126b3f3243d0534e61704efac7ae6f4544b4979dadb01e9c084c6707ae",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24958-951447973b850655.html",
   "itemId": 24958,
   "month": 11,
@@ -22157,11 +22165,13 @@
   "sourceHash": "9f0fcdc38aa986774a03df7695607e11719959854bccdf0beb9e8db198c4b9bb",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 13번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "f63c94e667ef19b5e27a79c9c37d954993d66fda97eb6f4309ab261d86f9d709",
+  "contentHash": "b2e077bdd1f62c8227532eed6f06cadf37d335606028f7c7f750e9ab1d6e9fa1",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24959-e87d0385692635dd.html",
@@ -22171,13 +22181,15 @@
   "sourceHash": "c619d2d4a26d157bc35538e9b89fee9678b5b082cd0628d60a7a624755c6e271",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 14번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "52e4a718cec4c7879326254ad3c1b0f5e7f2c9caeae184e1d96c76c89f429703",
+  "contentHash": "746b7c68a5dae1808f2651a9244ae339060cc4cf8480707de80d9a7db17426ec",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24960-41b2e1a125deebb5.html",
   "itemId": 24960,
   "month": 11,
@@ -22185,11 +22197,13 @@
   "sourceHash": "b86c771f7d4e1b84437508112d54ed4218c8630129ca05888cc91edf85e62172",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 15번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "3379fdfa0566c83f701553270eef281984e6d2d367c8cdac7e8fdab8ee1317b9",
+  "contentHash": "a50b24cf6df49604c9ec23c1deedf86fa7589d53e13d629e2de69098b3925a32",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24965-a301a127750b51d4.html",
@@ -22199,11 +22213,13 @@
   "sourceHash": "da253c21c61dccd90f86ff956a28efafe292c359e0da2bc8d8d781914f3f2cd5",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 20번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "10938df1b798cf53430251514fd7736b539e3f504690e2f8979c9c9d6d4653f6",
+  "contentHash": "e28ffc9b00fcbfd453760e7b913065acba86440ccea450f54a5175ca82156478",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24966-fded138794f1039f.html",
@@ -22213,13 +22229,15 @@
   "sourceHash": "7f100b05c6105b459357252f76fae3e5b7b45cda8fa6201c9233f424ed09ec5c",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 21번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "6e4dd288aa37701d9c021b492ce39df5b43b5a93c647dd8f5bb3e1a16adaa2c7",
+  "contentHash": "1df35a8de5ce5f1647b8cd55b575aaea831fefe48b09e31a6d3d1184472b5ff7",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24967-e06f77a386d985ba.html",
   "itemId": 24967,
   "month": 11,
@@ -22227,13 +22245,15 @@
   "sourceHash": "04e8c6d7a12da4dfaf590f12fdb2196b87234518bfdcab4c849efd2609265d7b",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 공통 · 22번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "6a4f34902e2e9d1adabec45b4860888a08191973c7666b7e0de83b210d00e9e7",
+  "contentHash": "f3e37e793f87c770d7d35bc645a8af97e7dd65a79f7f06df30046cc9d0d091ee",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24973-06f36e35f004cff8.html",
   "itemId": 24973,
   "month": 11,
@@ -22241,11 +22261,13 @@
   "sourceHash": "453cb3cc4b051203414589cf21834b0fc27ac82ba72e3c1200d3be25b9e472fe",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 기하 · 28번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "1ed6cecb5a1165e6c863a43a1928f764a87b652a38fe9fff28e9bdaaebc85125",
+  "contentHash": "0e6858450f2815c3808b013b6bfd34da32851d6f734beb7af33e6b5e305d4a3d",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24974-c2dd01dcd825e7f1.html",
@@ -22255,11 +22277,13 @@
   "sourceHash": "33901b804df919e48bd259d7ab1fa58a9c7f1cf2dadc3852a11c84255f9e1d18",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 기하 · 29번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "2c0c77a0a779c1b2483e7f640da4f81d1113bda1c2e4a473e34101a5b9823afa",
+  "contentHash": "b3598ce14201680e43e3242ba30820883facbfa249d2954bb3255bec3fa4c6f1",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24975-1ea887b2100da3e9.html",
@@ -22269,11 +22293,13 @@
   "sourceHash": "84c78ce0c3c27ef6563969a25e2a5cfd49c5a14b1a745bf2edc5d3ca67069039",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 기하 · 30번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "acb72b2512ea85a71458a3a9bb1ebbf957df06df08e33227c04bcae99f93f416",
+  "contentHash": "24573cb281ee74f0034c3c581f21440355e0b704b916bb4921fc2175d787ebef",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24981-3d046b9aedcf2bb3.html",
@@ -22283,11 +22309,13 @@
   "sourceHash": "a38f1d53c6fb09f9300eda9353e536d80700ff49c7b88fec87b8efb00cce043f",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 미적분 · 28번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "71dc034e5aff70c30a3ad405f1da11f5c6a478eb28899facb621dc01cc95acf4",
+  "contentHash": "786b62734b5afcdf2affea9bd5ce12d5ebff5b4ed0c5d2c6b27dd7a7a265d881",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24982-7bd1ce3bf4e00247.html",
@@ -22297,13 +22325,15 @@
   "sourceHash": "78e5a814bb5e50079a1abd0dcc43248e737c81277dee0f9862ce5b2a0ed8a86a",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 미적분 · 29번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "138597c05089d76b919b60ab0afc97f39487d5f189901b7db8f62b6617cd411a",
+  "contentHash": "89936160442fec1a25cfb64448f458a3923bdfcf5e7dd26f7863cfec5c702afb",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24983-371f2b1fd9959395.html",
   "itemId": 24983,
   "month": 11,
@@ -22311,11 +22341,13 @@
   "sourceHash": "546eebd2ac89c3f9d30d0e4cad754e6525d2f9f65d884dabb99de159c9503cae",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 미적분 · 30번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "7570a070d1ece238b8dcf5217899017650aff6d12d1224b170b6ba6441603c13",
+  "contentHash": "fbd7e4b73b6c6e4c216f72e2d8f32e8ea7a53344497232eb431a87d9e6a500f8",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24989-02819cf1668a9aa9.html",
@@ -22325,11 +22357,13 @@
   "sourceHash": "d18cb880a97a00dd2ba3272ca8b643683e9ea668834acd4eb03829dad68d8302",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 확률과 통계 · 28번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "25a1005a2cb44632e862f2805cf5f51c4c58b243bb8a1f050ee9ba91546f2166",
+  "contentHash": "2a9d03e1e75478b65269dd567a1f702620ac64efb541b5d0a32dd5ca0f8ae4be",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24990-ff4f9e0365cf5049.html",
@@ -22339,11 +22373,13 @@
   "sourceHash": "b3e0909432d0f76caf39006da507231c61b8900d38ec0d673627821f332f1c54",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 확률과 통계 · 29번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2025,
-  "contentHash": "c59bd02772fb8eae60efee6b458d6ed4bb225d00e1e720a373b8ca4adf31c205",
+  "contentHash": "9169d27ba9e1b51f347940a5212386bb6b8b0dbe4cc4888e7d4e751de0810691",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24991-68de1f49a7f33770.html",
@@ -22353,6 +22389,8 @@
   "sourceHash": "a48c1803bf2b72558b9b11b7a55302215d1907e2c3bbe7bc786cbc8a7795a6e1",
   "sourceKind": "csat",
   "sourceLabel": "2025년 시행 수능 · 2026학년도 · 확률과 통계 · 30번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  }
 ]
