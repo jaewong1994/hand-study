@@ -11,13 +11,14 @@
 .canonical-hand h2 { font-size: 1.2rem; margin: 0 0 .8rem; }
 .canonical-hand { color: #232220; line-height: 1.64; }
 .canonical-hand .blk { margin: 0 0 .55em; }
-.canonical-hand .blk.math { max-width: 100%; overflow-wrap: anywhere; }
+.canonical-hand .blk.math { max-width: 100%; overflow-x: auto; padding-block: .15em; }
+.canonical-hand .blk.math .katex { white-space: normal; }
 .canonical-hand .blk.math[data-ans] { padding: .16em 0; margin-top: .3em; font-weight: 550; }
 .canonical-hand .blk.math[data-ans] > .tex { border-bottom: 1.5px solid currentColor; }
-.canonical-hand .blk.graph { position: relative; margin: .7rem 0 1rem; max-width: 100%; }
+.canonical-hand .blk.graph { position: relative; margin: .7rem 0 1rem; }
 .canonical-hand .glab { position: absolute; white-space: nowrap; font-size: .86em; line-height: 1; }
 .canonical-hand .graph > svg { display: block; overflow: visible; }
-.canonical-hand .cases { display: flex; align-items: center; }
+.canonical-hand .cases { display: flex; align-items: center; overflow-x: auto; max-width: 100%; }
 .canonical-hand .cases .brace:after { content: "{"; font-size: 2rem; margin-inline: .12em; }
 .canonical-hand .cases td { padding: .12em .3em; }
 .canonical-hand .row { display: flex; gap: .8em; flex-wrap: wrap; }

@@ -1,0 +1,40 @@
+.epsilon-math-ink .eps-pen-rule,
+.epsilon-math-ink .eps-pen-root {
+  position: relative;
+}
+
+.epsilon-math-ink .eps-pen-rule {
+  border-bottom-color: transparent !important;
+}
+
+.epsilon-math-ink .eps-pen-root > svg:not(.eps-pen-stroke) {
+  visibility: hidden;
+}
+
+.epsilon-math-ink .eps-pen-stroke {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100% !important;
+  height: 100%;
+  overflow: visible !important;
+  display: block;
+  pointer-events: none;
+}
+
+.epsilon-math-ink .eps-pen-rule > .eps-pen-stroke {
+  top: .015em;
+  height: .05em;
+}
+
+
+.epsilon-math-ink .eps-pen-stroke > path {
+  stroke: currentColor;
+  fill: none;
+}
+
+.epsilon-math-ink > .eps-pen-compact {
+  transform: scaleX(var(--eps-compact-width));
+  transform-origin: left center;
+  margin-inline-end: var(--eps-compact-reduction);
+}

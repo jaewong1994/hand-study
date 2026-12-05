@@ -2,16 +2,18 @@
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2027학년도 수능 미적분 25번 · 손풀이 노트</title>
 <link rel="stylesheet" href="../assets/katex/katex.min.css"><link rel="stylesheet" href="../assets/hand-board.css">
-<link rel="stylesheet" href="../assets/canonical-hand.css"></head>
+<link rel="stylesheet" href="../assets/canonical-hand.css">
+<link rel="stylesheet" href="../assets/canonical-math-ink/faces.css"><link rel="stylesheet" href="../assets/canonical-math-ink/skin.css"></head>
 <body><main class="wrap canonical-page">
 <nav class="top"><a href="../index.html">← 손풀이 노트 목록</a></nav>
 <header class="hb-head"><h1>2027학년도 수능 미적분 25번</h1><p>2026년 11월 시행 · 홀수형</p></header>
 <section class="problem" aria-label="문제"><p>등비수열 \(\left\{ a_{n} \right\}\)에 대하여 \(\lim_{n \rightarrow \infty} \frac{a_{2n}+a_{n}}{3 \times 4^{n-1}}=1\)일 때, \(a_{4}\)의 값은? [3점]</p>
 <p>① \(12\)　② \(14\)　③ \(16\)　④ \(18\)　⑤ \(20\)</p>
 <p class="kice-source"><a href="https://cdn.kice.re.kr/dev-27dae-suneung/index.html">한국교육과정평가원 문제지 및 정답</a></p></section>
-<!-- canonical:start --><section class="paper canonical-hand"><h2>손풀이</h2><p>해설을 작성 중입니다.</p></section><!-- canonical:end -->
+<!-- canonical:start --><section class="paper canonical-hand" data-edition="KG-S27"><h2>손풀이</h2><div class="blk note" id="ratio" style="margin-top:3pt;color:#2b2b2b;transform: translateY(-0.14pt) rotate(0.36deg);"><span class="kr">첫째항을 </span><span class="tex " data-tex="a_1"></span><span class="kr">, 공비를 </span><span class="tex " data-tex="r"></span><span class="kr">라 하자. 주어진 극한이 </span><span class="tex " data-tex="1"></span><span class="kr">이므로 </span><span class="tex " data-tex="a_1\ne0"></span><span class="kr">이다.</span></div><div class="blk math" id="start" style="margin-top:3pt;color:#2b2b2b;transform: translateY(-0.41pt) rotate(-0.55deg);"><span class="tex " data-tex="\dfrac{a_{2n}+a_n}{3\cdot4^{n-1}}"></span></div><div class="blk math" id="rewrite" style="margin-top:3pt;color:#2b2b2b;transform: translateY(0.44pt) rotate(-0.45deg);"><span class="tex " data-tex="=\dfrac{a_1}{3}\left[r\left(\dfrac{r^2}{4}\right)^{n-1}+\left(\dfrac r4\right)^{n-1}\right]"></span></div><div class="blk note" id="small" style="margin-top:3pt;color:#2b2b2b;transform: translateY(0.05pt) rotate(0.07deg);"><span class="tex " data-tex="|r|&lt;2"></span><span class="kr">이면 두 항이 모두 </span><span class="tex " data-tex="0"></span><span class="kr">으로 간다. </span><span class="tex " data-tex="|r|&gt;2"></span><span class="kr">이면 첫 항의 절댓값이 한없이 커진다. 둘째 항의 크기는 첫 항의 </span><span class="tex " data-tex="1/|r|^n"></span><span class="kr">배라 이를 상쇄할 수 없다.</span></div><div class="blk note" id="boundary" style="margin-top:3pt;color:#1f5fe6;transform: translateY(-0.35pt) rotate(0.25deg);"><mark class="key-ink"><span class="kr">따라서 </span><span class="tex " data-tex="|r|=2"></span><span class="kr">이다. 이때 첫 거듭제곱은 항상 </span><span class="tex " data-tex="1"></span><span class="kr">이고, 둘째 거듭제곱은 </span><span class="tex " data-tex="0"></span><span class="kr">으로 간다.</span></mark></div><div class="blk math" id="first" style="margin-top:3pt;color:#2b2b2b;transform: translateY(-0.27pt) rotate(0.19deg);"><span class="tex " data-tex="\dfrac{a_1r}{3}=1\quad\Longrightarrow\quad a_2=3"></span></div><div class="blk math" id="answer" data-ans="1" style="margin-top:3pt;color:#ee3a3a;transform: translateY(-0.15pt) rotate(-0.57deg);"><span class="tex " data-tex="a_4=a_2r^2=3\cdot4=12"></span></div><p class="canonical-answer">정답 ①</p></section><!-- canonical:end -->
 </main>
 <script defer src="../assets/katex/katex.min.js"></script>
 <script defer src="../assets/katex/auto-render.min.js"></script>
+<script defer src="../assets/canonical-math-ink/skin.js"></script>
 <script defer src="../assets/canonical-hand.js"></script>
 </body></html>

@@ -7320,5 +7320,373 @@
   "sourceHash": "3113ade222e26c9639be03cf26c3962f662ac4e9e612cf1f68041277c7c449fd",
   "hadInteractiveGraph": false,
   "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c01",
+  "href": "external-items/kice-2027-math-c01.html",
+  "sourceHash": "190e55ab3d47c1cd63219a9de2f334e8f439c6082fe34d9c0aa17dfd5687b957",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c02",
+  "href": "external-items/kice-2027-math-c02.html",
+  "sourceHash": "3a40a7754002e3c3132b818f48c41b249b478ea572ecac33ace1fc914dc76d3f",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c03",
+  "href": "external-items/kice-2027-math-c03.html",
+  "sourceHash": "bdd97f69f9b2c8cf2ad16bbe468338a05c5079ac20c68588fccfa826be8ec322",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c04",
+  "href": "external-items/kice-2027-math-c04.html",
+  "sourceHash": "5038a89b7a99f979b88b01d18e65d82d95e65d880b3cb5623031f7f3ea2502b8",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c05",
+  "href": "external-items/kice-2027-math-c05.html",
+  "sourceHash": "2a811b4337560c2174de23fe86f87ada507619885afd02a5691c43054fa7500e",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c06",
+  "href": "external-items/kice-2027-math-c06.html",
+  "sourceHash": "9b288aba92318b3ffe7775ee43ec36a3f2751ea8de2b52d9677576b196bd80c9",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c07",
+  "href": "external-items/kice-2027-math-c07.html",
+  "sourceHash": "098cafb7a0439fa8cc81e20ddc03b5b49c0622d5ec1616d564c5419d4335af8f",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c08",
+  "href": "external-items/kice-2027-math-c08.html",
+  "sourceHash": "3ecbc0cc48c5f86094bb10c1d678e558d2d51b2a12ea2db9784938b36f56da99",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c09",
+  "href": "external-items/kice-2027-math-c09.html",
+  "sourceHash": "b5556b24ff36093d990c0bdb6f7e7c418ce632e3f60526c9e687e9b8f4a22d6f",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c10",
+  "href": "external-items/kice-2027-math-c10.html",
+  "sourceHash": "137a8a578f4bf22308766a2d43060aa29609c2e1360be286a9737d652a75fffe",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c11",
+  "href": "external-items/kice-2027-math-c11.html",
+  "sourceHash": "eaef4b29548f4e2558a466bf3eaacc7fc56d0bb8c9486495f50532422c7d90fe",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c12",
+  "href": "external-items/kice-2027-math-c12.html",
+  "sourceHash": "b12d0eceeeb28066bc728a8351f57a54d6bf2fb2da5b45f598468131ed7ee333",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c13",
+  "href": "external-items/kice-2027-math-c13.html",
+  "sourceHash": "57130e23f96d023f566a0a8d148379e7a1deef28ccb7bfb5cc7c6657cf35e776",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c14",
+  "href": "external-items/kice-2027-math-c14.html",
+  "sourceHash": "0965697b985bc171780d54d3d2dce4406af12b644e8674613dea6c13a7f9a824",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c15",
+  "href": "external-items/kice-2027-math-c15.html",
+  "sourceHash": "2e1c0838b19c6869b2c63bc2c4ae95a4ca01ce04311f78994548688b77ad9b55",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c16",
+  "href": "external-items/kice-2027-math-c16.html",
+  "sourceHash": "71f9134be8fd2597f043e350fdf704b9b6836383b64a766029a7443f79afcff1",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c17",
+  "href": "external-items/kice-2027-math-c17.html",
+  "sourceHash": "024b7748e43beabb8d38998e5a6f8da2456195a5fa50f910183d81f0d5464191",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c18",
+  "href": "external-items/kice-2027-math-c18.html",
+  "sourceHash": "77fe772488c35b670588be933f438afdb2a96591611feee66b589e0973f27274",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c19",
+  "href": "external-items/kice-2027-math-c19.html",
+  "sourceHash": "e558cb98314780d6058c81994b0500273aca173c4b374203828a93d9cae32808",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c20",
+  "href": "external-items/kice-2027-math-c20.html",
+  "sourceHash": "adc80c3a705940312b6e84f7164e09cd03836becd0ec9e95e885ab3d9be68696",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c21",
+  "href": "external-items/kice-2027-math-c21.html",
+  "sourceHash": "7b82d20bbea15533cce82b16da7081459a40cb4dcc0dcc280b8a18d5287282aa",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-c22",
+  "href": "external-items/kice-2027-math-c22.html",
+  "sourceHash": "b9d064898845cb53bb54b555fc0b620ae6327553bd7f55df0410feec22d1d5b5",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p23",
+  "href": "external-items/kice-2027-math-p23.html",
+  "sourceHash": "a538610cbe6b8d99c200cd9ab15c860171c56cae1bd9580ffa5bddf7f7702d29",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p24",
+  "href": "external-items/kice-2027-math-p24.html",
+  "sourceHash": "555a5089c487118399e54c4af883d5c01dd4616098855ddd889344d58a353d6e",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p25",
+  "href": "external-items/kice-2027-math-p25.html",
+  "sourceHash": "d653614f3289d78a74d5da74dfe6f652d353b4dbe94b7c12cc1acfd54f874132",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p26",
+  "href": "external-items/kice-2027-math-p26.html",
+  "sourceHash": "8cd3b07786f58269c6582727d8591693bf1d157e1b1511670d546104f6a889fe",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p27",
+  "href": "external-items/kice-2027-math-p27.html",
+  "sourceHash": "ddb73799e24d641016a2bbc711d48f664ae85315c28254ec6f7e7f5a1f2da1b1",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p28",
+  "href": "external-items/kice-2027-math-p28.html",
+  "sourceHash": "0e26cfa0f1db1390bd90cbbc1c8d4e30ad5a344ee93b0255cf0ba47bc377022f",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p29",
+  "href": "external-items/kice-2027-math-p29.html",
+  "sourceHash": "de8e41dbd3f27b23b5905a1c87ff5a06be2a632467029eeae5b691107f7fc3cf",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-p30",
+  "href": "external-items/kice-2027-math-p30.html",
+  "sourceHash": "d6cf6b9a7e86d32e7fb8d0ad7189525a900dc8f99b92736148f2e35e7a0807e6",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m23",
+  "href": "external-items/kice-2027-math-m23.html",
+  "sourceHash": "fd2853a0f84100b1f55e3a7c1fa9801f97ccca326017d5be0fc86584245199a8",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m24",
+  "href": "external-items/kice-2027-math-m24.html",
+  "sourceHash": "ba83ac4a78a9dbb9e4fc95d595caac7e711441956e4b12f67b8931b27300dd3b",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m25",
+  "href": "external-items/kice-2027-math-m25.html",
+  "sourceHash": "338e1f84be65dc3de7edae8a871423c9d96ebf67ffd10e8dd8df2beee4bb07f3",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m26",
+  "href": "external-items/kice-2027-math-m26.html",
+  "sourceHash": "0fbee7dc3bc80929c127bb9a3f25510c765c966e07b25fd138ef305987551231",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m27",
+  "href": "external-items/kice-2027-math-m27.html",
+  "sourceHash": "cd7435727ef6fab13c3e169073e87012825d58ce4019e5cceb3441a0555ed9a5",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m28",
+  "href": "external-items/kice-2027-math-m28.html",
+  "sourceHash": "db70a9af08348f47d9905f910ff4a27daee3eac3753f82c9e10eaa53e4bbc0d0",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m29",
+  "href": "external-items/kice-2027-math-m29.html",
+  "sourceHash": "943ab4f54470af43e7b3c3e63ecaa8333c9243f93d82f00fb92526ec3a27132f",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-m30",
+  "href": "external-items/kice-2027-math-m30.html",
+  "sourceHash": "06eebe2ce2e1fe10b7f947fd3caca93ddce35ad85317f67f36f3956b8f6f4519",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g23",
+  "href": "external-items/kice-2027-math-g23.html",
+  "sourceHash": "e65d8c3fc8df63d6900cafe6db6fc0c6ce6d8d1fce0f90ddf22c60eb2f8610ab",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g24",
+  "href": "external-items/kice-2027-math-g24.html",
+  "sourceHash": "014b95411d8df91342b171fca521c31b20446080828f0d39fdfba58f269a54c3",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g25",
+  "href": "external-items/kice-2027-math-g25.html",
+  "sourceHash": "322733bc6bbf3afdac96e3809803ab5583427c646dd9ba064b7feb63ee18b080",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g26",
+  "href": "external-items/kice-2027-math-g26.html",
+  "sourceHash": "d343ec9ff5c74e3628cc57eec654c30f9ce8f6344ec540ef040c8c5f09bbc6c8",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g27",
+  "href": "external-items/kice-2027-math-g27.html",
+  "sourceHash": "9cfa0f8367cfc7233863d2e723c1de4b425728adaa667e98cb80a52dad668525",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g28",
+  "href": "external-items/kice-2027-math-g28.html",
+  "sourceHash": "1bd411f4a513d02690d5b8a3bfe3841c0707c08d341740283a30315165511471",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g29",
+  "href": "external-items/kice-2027-math-g29.html",
+  "sourceHash": "b93750b41865900562eaaef270ab99d8cb573dbfa4614895207d4e7bfb8b70ec",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "boardId": "ebsi-2027-math-odd-g30",
+  "href": "external-items/kice-2027-math-g30.html",
+  "sourceHash": "919c0d133bcda997097a205e9f124306abc04f20423b575a08decd6531aff38d",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
  }
 ]

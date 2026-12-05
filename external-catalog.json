@@ -2714,7 +2714,7 @@
  {
   "sourceKey": "kice:2027:math:odd:c01",
   "sourceHash": "190e55ab3d47c1cd63219a9de2f334e8f439c6082fe34d9c0aa17dfd5687b957",
-  "contentHash": "4943ef83162af1183d4b4268fa4c3b40398e9a08e0f7b738617b8a5d1be27c97",
+  "contentHash": "439f8edaa2906c48a0c2199446544db1f5de9ff337e3017ea90cbefa39e0dfd1",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2725,12 +2725,13 @@
   "href": "external-items/kice-2027-math-c01.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c02",
   "sourceHash": "3a40a7754002e3c3132b818f48c41b249b478ea572ecac33ace1fc914dc76d3f",
-  "contentHash": "b7021aa938ed50fba0214522d1259c4dd38c7f3c28dd5454e824b884ec8a4362",
+  "contentHash": "853c09753773640ec362b11e62e102a1b888eed3d001c39c09f85f066df2d4f5",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2741,12 +2742,13 @@
   "href": "external-items/kice-2027-math-c02.html",
   "subject": "미적분Ⅰ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c03",
   "sourceHash": "bdd97f69f9b2c8cf2ad16bbe468338a05c5079ac20c68588fccfa826be8ec322",
-  "contentHash": "668b7ca7dc4b2b1d3554d2860a50b64575115f753908abf273d57cae6cca5d88",
+  "contentHash": "c9393146f2faef0792602a748809f4fca645a51bfd10d52859eaa286c65e1b13",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2757,12 +2759,13 @@
   "href": "external-items/kice-2027-math-c03.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c04",
   "sourceHash": "5038a89b7a99f979b88b01d18e65d82d95e65d880b3cb5623031f7f3ea2502b8",
-  "contentHash": "3f6bf61c00c67a0c5bdb9afbd636b8439610b0783fdd92e78269d1c1118d18c2",
+  "contentHash": "aacd266febd1e5f17d8693e70b894fcd7d525f2345dfbf40343a0d2cb615da98",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2773,12 +2776,13 @@
   "href": "external-items/kice-2027-math-c04.html",
   "subject": "미적분Ⅰ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c05",
   "sourceHash": "2a811b4337560c2174de23fe86f87ada507619885afd02a5691c43054fa7500e",
-  "contentHash": "5d95b1ed95322c1533af0ec1b38fd50cae26278a3e725021af9c407243697763",
+  "contentHash": "88f68f0fcf7be5f01023edf3c53f1f0a6e961234c5ac3ddacb828a29913e95ac",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2789,12 +2793,13 @@
   "href": "external-items/kice-2027-math-c05.html",
   "subject": "미적분Ⅰ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c06",
   "sourceHash": "9b288aba92318b3ffe7775ee43ec36a3f2751ea8de2b52d9677576b196bd80c9",
-  "contentHash": "c40387d6d6c2d7f9ed404390236c93b5b3ede07ff4f096408de50729dbf5b8d9",
+  "contentHash": "c353bb332049d317d0eb100f5d060e3bf0bf765fdc37682bc9f9fe3ef4c28a6c",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2805,12 +2810,13 @@
   "href": "external-items/kice-2027-math-c06.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c07",
   "sourceHash": "098cafb7a0439fa8cc81e20ddc03b5b49c0622d5ec1616d564c5419d4335af8f",
-  "contentHash": "bc650c1aa7b0317c17587ee66c7d47fa116fd42cc648847021af9139180fb0f5",
+  "contentHash": "9b994436042a1718cec2b10a8289195ca10ef544d22a5e3e3bd518dd0ec145db",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2820,13 +2826,14 @@
   "sourceLabel": "2027학년도 수능 공통 7번",
   "href": "external-items/kice-2027-math-c07.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c08",
   "sourceHash": "3ecbc0cc48c5f86094bb10c1d678e558d2d51b2a12ea2db9784938b36f56da99",
-  "contentHash": "dc9ce024bef4f07f0c386fbe0c976b710083788cdea3d570bb1aca6379abacd9",
+  "contentHash": "dac3831ac0258295826f3aea20b53ba1861de1d9546304048715e81cce1001f5",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2837,12 +2844,13 @@
   "href": "external-items/kice-2027-math-c08.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c09",
   "sourceHash": "b5556b24ff36093d990c0bdb6f7e7c418ce632e3f60526c9e687e9b8f4a22d6f",
-  "contentHash": "62338c05bda0f5d692cc572ebc39bcc5b04b968d63d4d6c60fc0081e2b832eb5",
+  "contentHash": "76a84bfbb6d18b658e263b5bdcdba95be680bdb4d99fe155764e544995d2bc9c",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2852,13 +2860,14 @@
   "sourceLabel": "2027학년도 수능 공통 9번",
   "href": "external-items/kice-2027-math-c09.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c10",
   "sourceHash": "137a8a578f4bf22308766a2d43060aa29609c2e1360be286a9737d652a75fffe",
-  "contentHash": "908b9f6c5f99395cb3ff0effbb595b97343e40dcd178befcf6f769bdfdcdd99b",
+  "contentHash": "b10bb6f8f11981a946ae0ea39540c0a11f7dad319af1e9a4e03ae7b868e9dec9",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2869,12 +2878,13 @@
   "href": "external-items/kice-2027-math-c10.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c11",
   "sourceHash": "eaef4b29548f4e2558a466bf3eaacc7fc56d0bb8c9486495f50532422c7d90fe",
-  "contentHash": "cb9b5d6cf175bc34c4797dea542737697152760e3f874b0cebe7f1ed5defdbf1",
+  "contentHash": "8b44ec5ed0be86f24b2cc37b82a0f8852d475a46c3b16bf488cf6c9df714775d",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2885,12 +2895,13 @@
   "href": "external-items/kice-2027-math-c11.html",
   "subject": "미적분Ⅰ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c12",
   "sourceHash": "b12d0eceeeb28066bc728a8351f57a54d6bf2fb2da5b45f598468131ed7ee333",
-  "contentHash": "b88f53c4c7d3fabb8812187a682df9f0f71d2469c84a7c2a4e6b46bfbbf6f76c",
+  "contentHash": "ab2bd20fe1585cc153393a62f7b13858cc1a0c00d8877cc7b73c831853864fad",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2901,12 +2912,13 @@
   "href": "external-items/kice-2027-math-c12.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c13",
   "sourceHash": "57130e23f96d023f566a0a8d148379e7a1deef28ccb7bfb5cc7c6657cf35e776",
-  "contentHash": "e3a4095e7c26f2b946be6dfd5d0e31ea3a7dc9faa8a858d8c6453de7daa4c9d7",
+  "contentHash": "9294c6a74151e1f4f17ad5bf81cd7dbc9edb0c910b6df2f5fd332bc3d7e6a6c7",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2916,13 +2928,14 @@
   "sourceLabel": "2027학년도 수능 공통 13번",
   "href": "external-items/kice-2027-math-c13.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c14",
   "sourceHash": "0965697b985bc171780d54d3d2dce4406af12b644e8674613dea6c13a7f9a824",
-  "contentHash": "9e62ce222db11640184868f0d1a57824d10531e0677cd21fecfff6f6b89e605f",
+  "contentHash": "485350bdb66682e7ae9706547271ab8dee53d7f119f2b0f1a469f2ca2dfd1b4f",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2932,13 +2945,14 @@
   "sourceLabel": "2027학년도 수능 공통 14번",
   "href": "external-items/kice-2027-math-c14.html",
   "subject": "대수",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c15",
   "sourceHash": "2e1c0838b19c6869b2c63bc2c4ae95a4ca01ce04311f78994548688b77ad9b55",
-  "contentHash": "4d8b3157c2d25b9223359dfd385cd23e0b4d5aef087676ca8381aef5c21b2b94",
+  "contentHash": "fa2ff509f2236cdb4030b89862793f0cba1841f80a50c4b90540854320c5e502",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2948,13 +2962,14 @@
   "sourceLabel": "2027학년도 수능 공통 15번",
   "href": "external-items/kice-2027-math-c15.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c16",
   "sourceHash": "71f9134be8fd2597f043e350fdf704b9b6836383b64a766029a7443f79afcff1",
-  "contentHash": "4be2f235ba79436a5b14c0259498a93816599a7f5fd8a90f3b736084c39d4efe",
+  "contentHash": "6e508611345b3d2752efa07d45be7a73a7831699269ddc94ef5d3b303b091346",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2965,12 +2980,13 @@
   "href": "external-items/kice-2027-math-c16.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c17",
   "sourceHash": "024b7748e43beabb8d38998e5a6f8da2456195a5fa50f910183d81f0d5464191",
-  "contentHash": "a11ea4e7075c60f021b06f09785d6cc1a9644d54cff92b9ec1c9c476821cda0b",
+  "contentHash": "708b5658d2ddc5a60798a8b013782ba1bd0bf06f7ad66a5e4e1d2c95bf00656c",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2981,12 +2997,13 @@
   "href": "external-items/kice-2027-math-c17.html",
   "subject": "미적분Ⅰ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c18",
   "sourceHash": "77fe772488c35b670588be933f438afdb2a96591611feee66b589e0973f27274",
-  "contentHash": "d1bcff06ed271219cda289a004b38333a878c4fedb4cffc7aaa6fa6932bc4144",
+  "contentHash": "534521ecd71946cba207b8022ad8f7c33fe336dd8f9dddc6347731001e19dc22",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -2997,12 +3014,13 @@
   "href": "external-items/kice-2027-math-c18.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c19",
   "sourceHash": "e558cb98314780d6058c81994b0500273aca173c4b374203828a93d9cae32808",
-  "contentHash": "97b2c405ed9b269088742c61d7f228cdd53f896560cc1722ffc3cecc5f275b95",
+  "contentHash": "a4c57aa1b3083b4e75033f15f143190cb40f11adef971ef10a0707b4f0148613",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3012,13 +3030,14 @@
   "sourceLabel": "2027학년도 수능 공통 19번",
   "href": "external-items/kice-2027-math-c19.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c20",
   "sourceHash": "adc80c3a705940312b6e84f7164e09cd03836becd0ec9e95e885ab3d9be68696",
-  "contentHash": "da3f622c44a89db551ead9625b18486526f86e14179498939b9adc82260474d0",
+  "contentHash": "a8b64cbb83c1356ae5a8764cbcdc1695740167c965b416e7fcd9102f376ff62b",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3028,13 +3047,14 @@
   "sourceLabel": "2027학년도 수능 공통 20번",
   "href": "external-items/kice-2027-math-c20.html",
   "subject": "대수",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c21",
   "sourceHash": "7b82d20bbea15533cce82b16da7081459a40cb4dcc0dcc280b8a18d5287282aa",
-  "contentHash": "0858e55a371d659d053e1c7efb75f522daa21697c0cd14f2e4c5f67c2291001f",
+  "contentHash": "041c89fcecdc858da7d9f135f547208a7728488acd99d74116113ef5a3dac69a",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3044,13 +3064,14 @@
   "sourceLabel": "2027학년도 수능 공통 21번",
   "href": "external-items/kice-2027-math-c21.html",
   "subject": "미적분Ⅰ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:c22",
   "sourceHash": "b9d064898845cb53bb54b555fc0b620ae6327553bd7f55df0410feec22d1d5b5",
-  "contentHash": "3d21b237f2cd69de4a9ea3442326f523bde061e94a4bbedd207fbdb581533748",
+  "contentHash": "009d4953dd78d5ba54bedd738c69e99dd7ebc76fc2c8de69c698f635c90751ed",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3061,12 +3082,13 @@
   "href": "external-items/kice-2027-math-c22.html",
   "subject": "대수",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p23",
   "sourceHash": "a538610cbe6b8d99c200cd9ab15c860171c56cae1bd9580ffa5bddf7f7702d29",
-  "contentHash": "0998b1688a449cade7fbfb5996195c7c0938af138911bdb154ba26baa117283f",
+  "contentHash": "77c39e356154aa61a9033b41ba0d92376b2b2e03bbc072a43c4b1346fca5d183",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3077,12 +3099,13 @@
   "href": "external-items/kice-2027-math-p23.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p24",
   "sourceHash": "555a5089c487118399e54c4af883d5c01dd4616098855ddd889344d58a353d6e",
-  "contentHash": "fc6a6b4a12c247f7652ca562263e3440be970d6ea9073b859ccb5bb980ffeb28",
+  "contentHash": "a39a48c42cb517f04aafc09feb5f7116173a4c22cbf96d2792d2ba02377d947c",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3093,12 +3116,13 @@
   "href": "external-items/kice-2027-math-p24.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p25",
   "sourceHash": "d653614f3289d78a74d5da74dfe6f652d353b4dbe94b7c12cc1acfd54f874132",
-  "contentHash": "cdbba0e4c2bf4676b6c5bc2ce6dceebb4614717c4b1d50d0321fdde9995ebfab",
+  "contentHash": "4a359c2a2736c868841a242f5a5f0a66658a434e48ba2f5f547c10e92678a151",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3109,12 +3133,13 @@
   "href": "external-items/kice-2027-math-p25.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p26",
   "sourceHash": "8cd3b07786f58269c6582727d8591693bf1d157e1b1511670d546104f6a889fe",
-  "contentHash": "04c8bc20f35fc2aecb5f8f0f56209cb2eb2c0a1300a4652332e2855412eb647f",
+  "contentHash": "64088f398dead4866f4a535ad117a38fcb16a80c165b47d0e82d996713fb7dfd",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3125,12 +3150,13 @@
   "href": "external-items/kice-2027-math-p26.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p27",
   "sourceHash": "ddb73799e24d641016a2bbc711d48f664ae85315c28254ec6f7e7f5a1f2da1b1",
-  "contentHash": "f53df1815adf957206537a92043862f7194c224aa71744cadd6b8e274b3fe258",
+  "contentHash": "101a28e9197cc18606b22ffe6003a714f9d6bebacd1e44c0f4bd7ca2d3baa78f",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3141,12 +3167,13 @@
   "href": "external-items/kice-2027-math-p27.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p28",
   "sourceHash": "0e26cfa0f1db1390bd90cbbc1c8d4e30ad5a344ee93b0255cf0ba47bc377022f",
-  "contentHash": "9b3945c6da2ea5a4ed14a640e691d20735552d611efd4df5428fe3a495eab073",
+  "contentHash": "e58047d9ef1a75596d811dcb2f078822d363bdbfe4cde39cf37901d8d75a3ab3",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3157,12 +3184,13 @@
   "href": "external-items/kice-2027-math-p28.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p29",
   "sourceHash": "de8e41dbd3f27b23b5905a1c87ff5a06be2a632467029eeae5b691107f7fc3cf",
-  "contentHash": "26bc3f4f5e7d41f83c4f5d4a4e98e1c4e5e5fb4b3cf81415409f657242dd8d14",
+  "contentHash": "76c8721325e608ea821a1533095195ef019801a3d1283e2b5e40108edef46a6e",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3173,12 +3201,13 @@
   "href": "external-items/kice-2027-math-p29.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:p30",
   "sourceHash": "d6cf6b9a7e86d32e7fb8d0ad7189525a900dc8f99b92736148f2e35e7a0807e6",
-  "contentHash": "09441fab6a06a22c35b9f49fef61638cdf390247709774c52ee4797efea16753",
+  "contentHash": "18aa0b981fb10dcdb3f77a12d2539a550402359c9b5a75c0a78e05be3378c2a3",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3189,12 +3218,13 @@
   "href": "external-items/kice-2027-math-p30.html",
   "subject": "확률과 통계",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m23",
   "sourceHash": "fd2853a0f84100b1f55e3a7c1fa9801f97ccca326017d5be0fc86584245199a8",
-  "contentHash": "4bad8c477918653137ceb520a494ec2820833aca27972fab512813b87071e80e",
+  "contentHash": "931ed2c4debf6ee7eeb92928eccb3ee21a04f3cc2acdc22bbd205020b65dd033",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3205,12 +3235,13 @@
   "href": "external-items/kice-2027-math-m23.html",
   "subject": "미적분Ⅱ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m24",
   "sourceHash": "ba83ac4a78a9dbb9e4fc95d595caac7e711441956e4b12f67b8931b27300dd3b",
-  "contentHash": "e17e75e9379464f322c1e145bf56e3b09fd40c6266cb1257ffe8ac81670fa8a4",
+  "contentHash": "39f1efbd4724682727f1652b1454fe3739b6da8c9ccf378decb4e7ad046a4882",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3221,12 +3252,13 @@
   "href": "external-items/kice-2027-math-m24.html",
   "subject": "미적분Ⅱ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m25",
   "sourceHash": "338e1f84be65dc3de7edae8a871423c9d96ebf67ffd10e8dd8df2beee4bb07f3",
-  "contentHash": "81c5c27ee03355b4138ec72ec771778d7e9b33efc99e2e55f3c238679fff64ab",
+  "contentHash": "c3309f4c95402c44d7bbca33d763322e0417c80a491f1709263c7aeaf184e332",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3237,12 +3269,13 @@
   "href": "external-items/kice-2027-math-m25.html",
   "subject": "미적분Ⅱ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m26",
   "sourceHash": "0fbee7dc3bc80929c127bb9a3f25510c765c966e07b25fd138ef305987551231",
-  "contentHash": "f2817edbf735f302960e1dc67b20adb5442cfeb982e6f892e45405e117dee476",
+  "contentHash": "c7db9b6afd41c8cf876b47fff41e46dd3420dd9e664ed73228d080ee7507b2db",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3253,12 +3286,13 @@
   "href": "external-items/kice-2027-math-m26.html",
   "subject": "미적분Ⅱ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m27",
   "sourceHash": "cd7435727ef6fab13c3e169073e87012825d58ce4019e5cceb3441a0555ed9a5",
-  "contentHash": "dbec2e016397d1256a117d58d507fe72615d749dc8399a7dd106dcd7e4111096",
+  "contentHash": "7f94da385535b02bca6eb15f8edad3c4d7d30b8576eefdda44470485ef2bfc40",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3268,13 +3302,14 @@
   "sourceLabel": "2027학년도 수능 미적분 27번",
   "href": "external-items/kice-2027-math-m27.html",
   "subject": "미적분Ⅱ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m28",
   "sourceHash": "db70a9af08348f47d9905f910ff4a27daee3eac3753f82c9e10eaa53e4bbc0d0",
-  "contentHash": "9d19d9006c0666bae70a19c4c026ae232710387e9cb70dec7643fd562fc84fcb",
+  "contentHash": "0fa0abe0f478f6944b3557331377dce48e4b947e38d09a4381ff8bd0dc6f5bff",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3284,13 +3319,14 @@
   "sourceLabel": "2027학년도 수능 미적분 28번",
   "href": "external-items/kice-2027-math-m28.html",
   "subject": "미적분Ⅱ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m29",
   "sourceHash": "943ab4f54470af43e7b3c3e63ecaa8333c9243f93d82f00fb92526ec3a27132f",
-  "contentHash": "c26b5ff089b3f87840e87fc287d9e2cb60af9b63bdcbb7f4c857ec32ea5ae107",
+  "contentHash": "888d83781c41d9758b47b3cc810323011670633a78a6112216743f52ff584b66",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3301,12 +3337,13 @@
   "href": "external-items/kice-2027-math-m29.html",
   "subject": "미적분Ⅱ",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:m30",
   "sourceHash": "06eebe2ce2e1fe10b7f947fd3caca93ddce35ad85317f67f36f3956b8f6f4519",
-  "contentHash": "aeb283c87eb2df1a3586b05ce5f85eb0a6eaedf4413c916e46596faf30d51062",
+  "contentHash": "789b88fd6f6fec170b8143d80a50012b8a8b637ec55a59f5c56d426c9e868fc6",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3316,13 +3353,14 @@
   "sourceLabel": "2027학년도 수능 미적분 30번",
   "href": "external-items/kice-2027-math-m30.html",
   "subject": "미적분Ⅱ",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g23",
   "sourceHash": "e65d8c3fc8df63d6900cafe6db6fc0c6ce6d8d1fce0f90ddf22c60eb2f8610ab",
-  "contentHash": "959545dd37248643de566675e589a8764c438a9604f34b2ec02c4a030076324d",
+  "contentHash": "48edd28fa6b75c006c0a7671b14838fecb731f2e852bf777c7b433afa670b536",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3333,12 +3371,13 @@
   "href": "external-items/kice-2027-math-g23.html",
   "subject": "기하",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g24",
   "sourceHash": "014b95411d8df91342b171fca521c31b20446080828f0d39fdfba58f269a54c3",
-  "contentHash": "669260745d81182e6ed85a2434cf1f8d91ecf08b1d4bc25233c93a60e301c436",
+  "contentHash": "95e57a8e773477458e4a453ee33f7cf2bc8feb4a6f4c3aa6b23a62836cc580a0",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3348,13 +3387,14 @@
   "sourceLabel": "2027학년도 수능 기하 24번",
   "href": "external-items/kice-2027-math-g24.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g25",
   "sourceHash": "322733bc6bbf3afdac96e3809803ab5583427c646dd9ba064b7feb63ee18b080",
-  "contentHash": "4db2f428d6b7280e803c9403c6a268040164a694f766e498af56c54feb666a31",
+  "contentHash": "fc21395b5032bbd4fec259de8da3cb2dcff1095185cb6334cbd04dc8ed01d390",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3365,12 +3405,13 @@
   "href": "external-items/kice-2027-math-g25.html",
   "subject": "기하",
   "graphStages": 0,
-  "solutionEdition": "pending"
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g26",
   "sourceHash": "d343ec9ff5c74e3628cc57eec654c30f9ce8f6344ec540ef040c8c5f09bbc6c8",
-  "contentHash": "dc4314c6fabff9b6c715f460119f6342cd7705e4eb9dbc2c3cc5cf441658da6c",
+  "contentHash": "0c9c740ace598a6951680e3a9b82028843a44fd9d35da401b651cbcc7b593b7f",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3380,13 +3421,14 @@
   "sourceLabel": "2027학년도 수능 기하 26번",
   "href": "external-items/kice-2027-math-g26.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g27",
   "sourceHash": "9cfa0f8367cfc7233863d2e723c1de4b425728adaa667e98cb80a52dad668525",
-  "contentHash": "0e8a09ad33a6992a838e8304202ce6f3a5e090968ccb15e9491a656aac7572c0",
+  "contentHash": "bb90de3e04fda087a993dfab5e9ca88ea2b3a06f93b9243f9cd52b1a2fb4a131",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3396,13 +3438,14 @@
   "sourceLabel": "2027학년도 수능 기하 27번",
   "href": "external-items/kice-2027-math-g27.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g28",
   "sourceHash": "1bd411f4a513d02690d5b8a3bfe3841c0707c08d341740283a30315165511471",
-  "contentHash": "ce8a88dfb347175d802cefb8ce4fa7b390649f4fccd08a0a505bac5b2d5f25fb",
+  "contentHash": "5871694bb46b27cefa03f9ad34f9811ee54ea9c38efe16bae3b5e8886e84d26f",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3412,13 +3455,14 @@
   "sourceLabel": "2027학년도 수능 기하 28번",
   "href": "external-items/kice-2027-math-g28.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g29",
   "sourceHash": "b93750b41865900562eaaef270ab99d8cb573dbfa4614895207d4e7bfb8b70ec",
-  "contentHash": "d8a2c84fbf847e02c90c1d3ac799b2248b742ffd8a7b10c2330df6656d303bce",
+  "contentHash": "695524ed0e809ebac23acc5b1dc2ed28aea101d22426d5c2b9d6f355a1a1e854",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3428,13 +3472,14 @@
   "sourceLabel": "2027학년도 수능 기하 29번",
   "href": "external-items/kice-2027-math-g29.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 1,
+  "solutionEdition": "KG-S27",
+  "board": true
  },
  {
   "sourceKey": "kice:2027:math:odd:g30",
   "sourceHash": "919c0d133bcda997097a205e9f124306abc04f20423b575a08decd6531aff38d",
-  "contentHash": "98eb4ba5a5365cae338ce481486e45d099a7eda7e06f2eba7b050e7713c6cae2",
+  "contentHash": "6415e70bf684644105d38cf8b6de4e13a68d3debc28d5914cb3f67526527508a",
   "adminYear": 2026,
   "grade": 3,
   "month": 11,
@@ -3444,7 +3489,8 @@
   "sourceLabel": "2027학년도 수능 기하 30번",
   "href": "external-items/kice-2027-math-g30.html",
   "subject": "기하",
-  "graphStages": 0,
-  "solutionEdition": "pending"
+  "graphStages": 2,
+  "solutionEdition": "KG-S27",
+  "board": true
  }
 ]
