@@ -12170,8 +12170,11 @@
   "number": 9,
   "track": "기하",
   "sourceHash": "60527b02fdda276bb7e5bb522c83549ff88d9cf692253658064ad3a972f35b8f",
-  "contentHash": "61d5c3e40b2afd39bf88ff34317460e796b856d06c87d9ebdb0434614d5d3319",
-  "href": "items/17473-1e043da28c35396e.html"
+  "contentHash": "25d5c55d2a010991a977c7c296a2930cc1fea167a7e23cc7fee90c5d41ad02e1",
+  "href": "items/17473-1e043da28c35396e.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 17474,
@@ -12182,8 +12185,11 @@
   "number": 10,
   "track": "기하",
   "sourceHash": "213cb2f4a15ebadc3abfa909303142cd0625ce0a36e1d1e2667097a8429df486",
-  "contentHash": "c8d7eedf9bdaeb453a6e3e79fc1225d4793fdb0d7ad5adec12e2e932b23ae371",
-  "href": "items/17474-06ebdc401e117d19.html"
+  "contentHash": "f3ef807815a29203cdc625980f2f5a11747265e9d72db23074097ed13a392f58",
+  "href": "items/17474-06ebdc401e117d19.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17475,
@@ -12194,8 +12200,11 @@
   "number": 11,
   "track": "기하",
   "sourceHash": "a056e26084f102fe7cd75c7d2f1b67222e6e5abe4a7c2a946dd22907a18cdf31",
-  "contentHash": "57d32ad49bf81c8f0e8cb338f30eb9400e140bb6a8c3d639d14b621a33dfc190",
-  "href": "items/17475-267631ecaade1c48.html"
+  "contentHash": "7bd3cd89b4115b2c18f5b53dd245b2084259bad6a4d0f2e1dd2aea62944f497d",
+  "href": "items/17475-267631ecaade1c48.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17476,
@@ -12206,8 +12215,11 @@
   "number": 12,
   "track": "기하",
   "sourceHash": "a742d8f2256f374a7a4cccebed4f83f201b670bcc055a8dcaacc145fcbf708a5",
-  "contentHash": "3fca8a76cae2f088cd99eecd090436a6ff8e3ddc79e9ee85f1e57a78fe487e0a",
-  "href": "items/17476-048157a0026f86e3.html"
+  "contentHash": "aff002e411ca90eb66baab0842a950b56a186cccb63ceed3bbb06687c77b2e1e",
+  "href": "items/17476-048157a0026f86e3.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17477,
@@ -12218,8 +12230,11 @@
   "number": 13,
   "track": "기하",
   "sourceHash": "1852d192c1550e90204d790036ce11562885e2fa6394dd1c3ad78024b0eaa076",
-  "contentHash": "73ac5bd70f9d1f4da1e6cced131111c76864f73b3ab9164ae306ebca8b9abf10",
-  "href": "items/17477-63cf09a77612a9cc.html"
+  "contentHash": "d8944887f24b055dc6bb8cb1b74bd59c78a0903d6e5183dde019217f740e7187",
+  "href": "items/17477-63cf09a77612a9cc.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17478,
@@ -12230,8 +12245,11 @@
   "number": 14,
   "track": "기하",
   "sourceHash": "df3c24c7e283b7b1bf9839a8a07155b1287ab16d5d62d06fa0ff05dfbcbbe170",
-  "contentHash": "f1c505625092fa9dd090d2c220bcca98d19d243eaf8c9cd6157f607478bde02e",
-  "href": "items/17478-488044cfea5c10df.html"
+  "contentHash": "0aff25056049ff2c9d966bfac99f661ddbb27f0f760a98e02cf943baaa50c787",
+  "href": "items/17478-488044cfea5c10df.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 17479,
@@ -12242,8 +12260,11 @@
   "number": 15,
   "track": "기하",
   "sourceHash": "cda415b74275d1b2f7ae4d13c95f271556da789a65840221a713d99f72903245",
-  "contentHash": "7f4d88630b3bc9e0869d0e6f40e70657eea1e4403e043fab61fab332899c3f75",
-  "href": "items/17479-9dc576f3418b3051.html"
+  "contentHash": "3932229f01595fc86e717405791bd0a9a075fe94c4fbd291dbf413f23a8b4d40",
+  "href": "items/17479-9dc576f3418b3051.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17484,
@@ -21783,9 +21804,9 @@
  },
  {
   "adminYear": 2022,
-  "contentHash": "d08a2027982f38363f29c7d8fae7859cc2db744c116dd746022b0fc725622d57",
+  "contentHash": "0a7fb1a19a0b6c054b9e5b65fcf1db55a2db9571fd600c22d5ac9fc4b16b1250",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24827-8137d1cf830783ef.html",
   "itemId": 24827,
   "month": 11,
@@ -21793,13 +21814,15 @@
   "sourceHash": "d27767cbc363bf820a7037cfa316acaabf13c7e6d2b7bcdded425e8ae1eac138",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 공통 · 20번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "6db17f67a7e5ff9d81e9240abc77a455060de1c84470a0e1388106b48dfac7c8",
+  "contentHash": "9fef606f6f2ef9f4fe4fe3c69e612e25a62fcab493ff0b96c43664fc6a70ec60",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24828-02823131d4e3d498.html",
   "itemId": 24828,
   "month": 11,
@@ -21807,13 +21830,15 @@
   "sourceHash": "2567f44fee396365c3b5f31bc2c73c7d76715f95ebcbeb38868d232d25e2f926",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 공통 · 21번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "8598b9329f76cc23e7a9b7c119808e74a3e4382a5e0a2513f1a42d9dafceefde",
+  "contentHash": "6e4e7944a3dd1f995cddbaf999857219950a142c5d163d58e53c3db00a38531e",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24829-70119ab62547100f.html",
   "itemId": 24829,
   "month": 11,
@@ -21821,11 +21846,13 @@
   "sourceHash": "74fa7cea8961036f158bc057ffc7cce5cf7904ab42ed5a99d77193e55e1cb03b",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 공통 · 22번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "cc9aa45b6c1f49b2c752c46d2bbdb94c52be1025566792eaf5aa2e9a6329c9ae",
+  "contentHash": "dd57f42c0c86990775bea559d80ff1973f83c3ce39841fff66445c74e9f0d5ed",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24835-9f4b2296ff31d592.html",
@@ -21835,13 +21862,15 @@
   "sourceHash": "f552085889799600c64af9f36ca97071d73a52fb6aac4275cefb96e08814d610",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 기하 · 28번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "c61175c6bd3cf216e621c7250062abcefc29f04bd348b6dc97ca0eea5f5ef678",
+  "contentHash": "3b08c86549c3cc6e98f049fa1d5a34f5bdf388179edf77b121bab681bc5b4107",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24836-2f80c25efb432524.html",
   "itemId": 24836,
   "month": 11,
@@ -21849,13 +21878,15 @@
   "sourceHash": "d821f07e38d4d41ef0f92e5eb165b5fcd0e915e41e8a1dd66d71211bae7383ec",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 기하 · 29번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "89299e791d97ab8b8e3231834f6c9730740af66cb24aa63c34991d4012890d07",
+  "contentHash": "c1fb4eadbdab361deb79accb80711d15b2c07254e70590f2202591da14fe1d57",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24837-7cd25832856bce36.html",
   "itemId": 24837,
   "month": 11,
@@ -21863,13 +21894,15 @@
   "sourceHash": "ee4f950bec7b19b03990e2b9c88dfc33a745880fc6c2aa335b063754e3ab45e3",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 기하 · 30번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "9c48a5b643a59706d280943a6e37840b6fb5ab42ac33ee3e05fb7967aeb47a46",
+  "contentHash": "31feb0977da88a4fa79ee6a153b42d34ced895090d88be06d54461fd139bef58",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24843-65ba7138b9992e4e.html",
   "itemId": 24843,
   "month": 11,
@@ -21877,11 +21910,13 @@
   "sourceHash": "721e2027ce883867cf07df4e1af83af5579756a4855f77fb437297c54b8d933f",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 미적분 · 28번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "525c0837059858ff18c937ccf3d3c82a37706adf8bc039230cf05984fc028d46",
+  "contentHash": "3acbdf75c5baf343f2eca43f490a0f50ec9e4b2f987e32c6eb236289192efdd2",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24844-553ef1ad6b1b65e8.html",
@@ -21891,13 +21926,15 @@
   "sourceHash": "d651ae605c4c7d1586aa1db368edd0c20c896c2b8bf66fd8e6b8d889ba23c2a2",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 미적분 · 29번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "b84f6b866bbef55294e7860dc830ea47f8fb5d5d4f2ffe8cdb80e21fa11fbc7c",
+  "contentHash": "7420486129dc8abe25dbef2015e8963315df6a8bb89b4d591c09c8999be58fa6",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24845-1f93522c9764034c.html",
   "itemId": 24845,
   "month": 11,
@@ -21905,11 +21942,13 @@
   "sourceHash": "1ab8a434a767b78969d8ba425b43b685108f8e8eed9381e180291d986becb84a",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 미적분 · 30번",
-  "track": "미적분"
+  "track": "미적분",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "4264dc2edb2e177e55ede106b937b6fb1d7b277f67348372c5217574ab0650a8",
+  "contentHash": "0513f0b3d9d322baa66f8079bd5a661b50d563d6b44ee34f711d2b7900b2589c",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24851-7b9c1e7affd94b09.html",
@@ -21919,11 +21958,13 @@
   "sourceHash": "6b22d29c3f7240f83052f91cd4973c22dc11f89ddcb1da8bc648a6c17633b67b",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 확률과 통계 · 28번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "c94753101cbe317d01ee04b36a85a7320ba65d81139508698549d5a5803e24a6",
+  "contentHash": "4a883f5565e65601f71aa6012b3b9a016b354d7ade36792749fc5cb34813519a",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24852-048f2f22be295a4d.html",
@@ -21933,11 +21974,13 @@
   "sourceHash": "6f383b254eb191dd68c9f985e7669a834aae9573890d5020582d5bbf0ed76679",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 확률과 통계 · 29번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2022,
-  "contentHash": "d6b3d064590c0e26477055078cebc187f11b4781bd48cf6f24e5c03961eee2d0",
+  "contentHash": "7eacc8b0b420a2402ca6a97bcc824beb911a58607adc88d9a6dd8e0146386e5a",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24853-abcca6d7ae48943b.html",
@@ -21947,7 +21990,9 @@
   "sourceHash": "485f697d3a781d908f1bc789efe6ea46e7e70a020bae2be2bc3244f35a6f2b21",
   "sourceKind": "csat",
   "sourceLabel": "2022년 시행 수능 · 2023학년도 · 확률과 통계 · 30번",
-  "track": "확률과 통계"
+  "track": "확률과 통계",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
