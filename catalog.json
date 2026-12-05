@@ -9155,8 +9155,11 @@
   "number": 22,
   "track": "확통",
   "sourceHash": "6e6a609bbdc494dac3bdf417521342ebe816bc9e8e685afd222fddb3df27a6bc",
-  "contentHash": "22914e00087c1689d2ac90ebdb1c664a40cf4fe73f0ba9a0aa9b3d8bce9de32b",
-  "href": "items/18098-fed09b5392fa99ca.html"
+  "contentHash": "cb031e6ad19205e796b2ac2c53e499d860fcdcf2ef878fdfcd71c2352a28b7ee",
+  "href": "items/18098-fed09b5392fa99ca.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18068,
@@ -9197,8 +9200,11 @@
   "number": 28,
   "track": "확통",
   "sourceHash": "bf3cea4357a50953c80ed518798d41b62b82ea2812e135e3ef52c5372bd5f775",
-  "contentHash": "ab77aac39401974cfbf3edab4e2fe33889aec71c93d478ab3f91d4b4a6c8efdf",
-  "href": "items/18104-aec71e1bd27edff1.html"
+  "contentHash": "ef0f584d1079eddf00c9d5c8c883eb0f1d1b58a887d400744cc59b52517e647a",
+  "href": "items/18104-aec71e1bd27edff1.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18069,
@@ -9224,8 +9230,11 @@
   "number": 29,
   "track": "미적분",
   "sourceHash": "099857c398ee53bb5ac6c3768071441be9a52639d2568339f74e5629d961326c",
-  "contentHash": "201a5897f869ba5059f480f2e34a1fba189d6a1af978ae46dab0b62823f2354e",
-  "href": "items/18087-409dbc4e68b6c71f.html"
+  "contentHash": "77421a0699749aef0571d425c65f316e3648856e3b89448c800ccdd05f7aca0c",
+  "href": "items/18087-409dbc4e68b6c71f.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18105,
@@ -9236,8 +9245,11 @@
   "number": 29,
   "track": "확통",
   "sourceHash": "4157d3d08d664ff588a2228721171e3c6a9245df0e4bdb00e533d850364e846c",
-  "contentHash": "5426a065f18843c2d8ab42b570bfeb4695c2bbd5862565c6c9549879ff609934",
-  "href": "items/18105-57cb16d8e4aaf57c.html"
+  "contentHash": "3be9b3947926a3239281c5a2fa0684535647811346cacc985ef6a8f6897c3d15",
+  "href": "items/18105-57cb16d8e4aaf57c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18070,
@@ -9263,8 +9275,11 @@
   "number": 30,
   "track": "미적분",
   "sourceHash": "d0c9e3287100dc383a191e0a73c394916aeddf1494106592054dc4b86a4282fd",
-  "contentHash": "72e7b1afcaf32354333211e41a37484134414e6ae6ee2cecc25d967dffbef917",
-  "href": "items/18088-72449a70f5c23fec.html"
+  "contentHash": "c92ed54e2097a9c2d162693f5544aa9aca1f7001e5eb6084c923593a9918f78f",
+  "href": "items/18088-72449a70f5c23fec.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 2
  },
  {
   "itemId": 18106,
@@ -9275,8 +9290,11 @@
   "number": 30,
   "track": "확통",
   "sourceHash": "943b517b3b8582d42698af3dc50d1976b71068db6e2d2d663f8519a05d544276",
-  "contentHash": "0a291d5ce9d812a7b02d97cdee2ed55d1def76bd04ed6c04a049365325397a0a",
-  "href": "items/18106-f3b4f38f8437dfa0.html"
+  "contentHash": "4c1bc26d0739eaf154a962f1a1432125ca8e10c5ce0eaeabd43a2a812b6ba23a",
+  "href": "items/18106-f3b4f38f8437dfa0.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17917,
@@ -9539,8 +9557,11 @@
   "number": 9,
   "track": "기하",
   "sourceHash": "48952279b8d0262971a111d1cc0afe2c5ecf0490cc4be4c5e5b10577e8f1672c",
-  "contentHash": "3f4286e01ecd491e8c7c5be6b1c2ec76bc78892583ee46ab5e83720d44bf71c3",
-  "href": "items/18019-fe9ea0c939040097.html"
+  "contentHash": "10db2b174ebfb9aaf16895b9a01c9fe19f49856b1e4300e1af4d00db86723cdd",
+  "href": "items/18019-fe9ea0c939040097.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18020,
@@ -9551,8 +9572,11 @@
   "number": 10,
   "track": "기하",
   "sourceHash": "ec4fe72f7066b26ea76421ff08dfbf227397300bd7f7e9daa0651f0da6209e7b",
-  "contentHash": "ca852fbbaee1b82882c8b3d2e868e39c132ffffe301a20a08b067064d2286be8",
-  "href": "items/18020-1f69171b07839122.html"
+  "contentHash": "fb40731e8a3ef0d3f0fcbbfae641ed5f8316637b57851a63d1818fb939cef509",
+  "href": "items/18020-1f69171b07839122.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18021,
@@ -9563,8 +9587,11 @@
   "number": 11,
   "track": "기하",
   "sourceHash": "5bb397ad0824065919b98266a81a58241cd5346d5453b2d327deff4aa644dade",
-  "contentHash": "bb5c9e984eeea790322e5b4f12e0f4472de234cef3956d3bf4b0ce3dd3e67e6d",
-  "href": "items/18021-30866da8c8a17e9b.html"
+  "contentHash": "f3bca35bf87f7fabede41046d493cae9912c74fb5861f010e7f14b7be7ddab1a",
+  "href": "items/18021-30866da8c8a17e9b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18022,
@@ -9575,8 +9602,11 @@
   "number": 12,
   "track": "기하",
   "sourceHash": "5a45b3d530b5c712e4823e505f69daea36be4f7924e260f8480ff65a61d7eee8",
-  "contentHash": "0ab669aa881830378e7f516e5d75ee1ab972d974cc7c788a57e8835ae19577ea",
-  "href": "items/18022-f4ac0a69412dfeaa.html"
+  "contentHash": "99ccf8a15d2eecc61a6cd53a3770dd345d74b85ecab65c58eff1173741a3c47c",
+  "href": "items/18022-f4ac0a69412dfeaa.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18023,
@@ -9587,8 +9617,11 @@
   "number": 13,
   "track": "기하",
   "sourceHash": "4100bcb4788a25aa3fc3551d091d5219ed2c5b68d4d20a7a2643cce4d91c4f1d",
-  "contentHash": "6c267c62195f82ff6ce4a1a5e88d710bb8e4c473a6d7cf110fff0a9517c7aeca",
-  "href": "items/18023-174ba4670b813b1d.html"
+  "contentHash": "ea982312a99210fd9dc035690a4ec4d9f9bdb236870a461d3d9ea77e212a3598",
+  "href": "items/18023-174ba4670b813b1d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18024,
@@ -9599,8 +9632,11 @@
   "number": 14,
   "track": "기하",
   "sourceHash": "b83a65ff1f13d2fdb0a857d84e8fefb69069b2743f0c1a6d3c6c8854562330c9",
-  "contentHash": "168984aaa072c4c33f968f36b8f94ab8a43e8103e3038f6fd84c192607858c6d",
-  "href": "items/18024-fab7c55b01be04b7.html"
+  "contentHash": "15cca1250915ecd843243e8dbd592960cc08d5e3af00029222c2b9d6f57f6a5c",
+  "href": "items/18024-fab7c55b01be04b7.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18025,
@@ -9611,8 +9647,11 @@
   "number": 15,
   "track": "기하",
   "sourceHash": "add73a5c52f02586bc9ef24c195694e1916bb5de241b247fdaeb94746ed33c8e",
-  "contentHash": "9bf439205ca45679c3b0a7fcf70efb3457671d5814129e397042912de591166a",
-  "href": "items/18025-45e02b58b53cb889.html"
+  "contentHash": "7e1bc2a44381074e3829adc21823abf7229ec3b14ec556f3a915966db661cb27",
+  "href": "items/18025-45e02b58b53cb889.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18030,
@@ -9623,8 +9662,11 @@
   "number": 20,
   "track": "기하",
   "sourceHash": "c8b174c2c22c29eee929d99132d3fbdd0c8cbd82c889bcefdd46a8a3875207bf",
-  "contentHash": "e444d618b5a4d7496a7701300c4f020955c40db353c6b1c08fd0c2e67c8fe03a",
-  "href": "items/18030-18fb9eb1f9dcc4de.html"
+  "contentHash": "19c6664fb42a646aa49ab76d859f2e0ca5a5171085fe4fffd82cc685e1a2fe8b",
+  "href": "items/18030-18fb9eb1f9dcc4de.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18031,
@@ -9635,8 +9677,11 @@
   "number": 21,
   "track": "기하",
   "sourceHash": "f6800dc50d5d634d3a1cfe7eceb74995f8e009d91b6c24ac79bafdc690aefff5",
-  "contentHash": "67bcec61fb9be90d5a5da9fa097a31deeaa5870e03fdfc885f58679077f685f1",
-  "href": "items/18031-d8de4e4949e522f3.html"
+  "contentHash": "7cbc4e1adb3a5c7b9df87161c5af574df9b1164ed9611192e06f984d32dd4229",
+  "href": "items/18031-d8de4e4949e522f3.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18032,
@@ -9647,8 +9692,11 @@
   "number": 22,
   "track": "기하",
   "sourceHash": "9bc2518f387cacb1bfe90f2209c352ccc701935137ce49c8042543218c08d985",
-  "contentHash": "a4f21ed053211eaa67f8a2d46cbb88bdc33fb399073fd3780511f80ae186a7bc",
-  "href": "items/18032-e6417b7f57b4d1d5.html"
+  "contentHash": "0cf244c4d991cfc83dcbf4b0f720bc79a7c59ae2b61e4cc303ec8bb952c0a007",
+  "href": "items/18032-e6417b7f57b4d1d5.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18071,
@@ -9659,8 +9707,11 @@
   "number": 22,
   "track": "미적분",
   "sourceHash": "a3ae228a9fab21ed066f8d1c97463a19ba4675e05612c62d8ce49c025b54d1dd",
-  "contentHash": "3a67e18581d1229abc7f397303c8bf26b61ca378e6f9418a14be14519d2c6270",
-  "href": "items/18071-f26ea07d5b492635.html"
+  "contentHash": "4228b8ceca83b3a9a0ac8d78c66a8af75e07ad746850fa4ae62ca715819dd30c",
+  "href": "items/18071-f26ea07d5b492635.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18089,
@@ -9671,8 +9722,11 @@
   "number": 22,
   "track": "확통",
   "sourceHash": "fc1b5ce1bc1b9d7d64a30edd7cf86ec3e674bce7dd224ad6085bf8d19efa03d7",
-  "contentHash": "32be495de8184f39fb3bd75c7877dff6d6b4247fb580c27177c49121be3c3c77",
-  "href": "items/18089-376c962310d2c12e.html"
+  "contentHash": "8018068abcf57658feb05e585343d9a3eab668461ec07c4f4ae04121d9b340de",
+  "href": "items/18089-376c962310d2c12e.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18038,
@@ -9683,8 +9737,11 @@
   "number": 28,
   "track": "기하",
   "sourceHash": "aba8c1bc320634f50bc2ca445210c35a0cc68897ef5d678032a28398149b2aac",
-  "contentHash": "0550b84dfd704b70657f43749e033cb0d0dce8562910afd44792e430d95f4e7f",
-  "href": "items/18038-7e513b682649f5ca.html"
+  "contentHash": "37b7b3d2693f046fc0fb9c26c787cbf714081e93fab376adaaec2a4c51cc4c06",
+  "href": "items/18038-7e513b682649f5ca.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18077,
@@ -9695,8 +9752,11 @@
   "number": 28,
   "track": "미적분",
   "sourceHash": "9048d58d855f6704bce36c9bee058230fc8169f64cf6009cc8f78ddd0a4a6088",
-  "contentHash": "5f6062f236fadb27dd2ab18afacbc5ca145182d1212db189c2ec2f7efcc92f95",
-  "href": "items/18077-9190594a841a13ae.html"
+  "contentHash": "dbbc81dd6c4792b312bb3dad1d4e2bb64295599e5da53fa54d3f58c07aa51c84",
+  "href": "items/18077-9190594a841a13ae.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18095,
@@ -9707,8 +9767,11 @@
   "number": 28,
   "track": "확통",
   "sourceHash": "7debce5c44f8833333a16ff91777c29ad14717dfe47fb0b2c65fd083cfea2daf",
-  "contentHash": "30460bc8321f887297c4b5b007d017ced96509a54fbb7fdcd89de72bbfaa4485",
-  "href": "items/18095-97ac852e3b40ec65.html"
+  "contentHash": "0394b02c36c78813293e5ed6af5be90932169c49f67832474df51abae0398c10",
+  "href": "items/18095-97ac852e3b40ec65.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18039,
@@ -9719,8 +9782,11 @@
   "number": 29,
   "track": "기하",
   "sourceHash": "ebf0b4b01e612616cb6ce297bd21e8fc2bb5914ab042880a8d0411d8a9263369",
-  "contentHash": "e53cb336112df13273ea004a01f3729a0754f93b321dbd85b8b3ceeaa432674b",
-  "href": "items/18039-677b1b703669e0f8.html"
+  "contentHash": "8caf0b6570886571101cbeeb2f92635b2e6b7d01080f62ef6d04468ac6cee293",
+  "href": "items/18039-677b1b703669e0f8.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18078,
@@ -9731,8 +9797,11 @@
   "number": 29,
   "track": "미적분",
   "sourceHash": "1a69abbbab23f1dde8cf6f586309dbb8e99257d9f7146faed8e15dd32915efe6",
-  "contentHash": "24fe15046b40ad6632fa72c0142a3bf2ed97e3cdd7ce282b7e6ed8288f090498",
-  "href": "items/18078-13f61e6d2d8ffb49.html"
+  "contentHash": "9eda8c4ffb301acf4ef09374bac71881ab3a4f188164db262685e2595f5fbbe2",
+  "href": "items/18078-13f61e6d2d8ffb49.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18096,
@@ -9743,8 +9812,11 @@
   "number": 29,
   "track": "확통",
   "sourceHash": "ad7f8818191d74d7cb5f27a91dadab5a3ff0577d86e7413ac1f328f5b6858f45",
-  "contentHash": "eae5f3610456e9c99cdf5bc860a8fdadfc1b7bd31bb2889bbc60e9317ac984c3",
-  "href": "items/18096-4134bbc58b668b5d.html"
+  "contentHash": "57e1b595cb3322f59b2fd0f26d46b2e86dd8fbd0da3a117b8494b8a4ed69b765",
+  "href": "items/18096-4134bbc58b668b5d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 18040,
@@ -9755,8 +9827,11 @@
   "number": 30,
   "track": "기하",
   "sourceHash": "4212c0473c4ef509e26ea5fd19b2c693e821877972fb9e7215b3d50cbf8bb658",
-  "contentHash": "3209937e94bfa3dbe1195bbf4d1160ef48261f9334dcb920e04ea36b744630e9",
-  "href": "items/18040-b8de426c2c3edb1d.html"
+  "contentHash": "3caf5d37a44153ad6702e07335eadcfd0fe653e62bea837d67af309562f6e38a",
+  "href": "items/18040-b8de426c2c3edb1d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18079,
@@ -9767,8 +9842,11 @@
   "number": 30,
   "track": "미적분",
   "sourceHash": "a7e8b480b3dcfdd579454eafa34de07f1545e54c2b2ca927b346a89c499b5f03",
-  "contentHash": "21aeeccc3ef2a36d9d5e10a451b76a4043fd61f4209bbf83486cea8bb6ae1ad3",
-  "href": "items/18079-dbb3d1481667926f.html"
+  "contentHash": "5fd428038e5b7746bd76c8b1fe2e41333f2ec8e1fa132c9156c59d531026e6d3",
+  "href": "items/18079-dbb3d1481667926f.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 18097,
@@ -9779,8 +9857,11 @@
   "number": 30,
   "track": "확통",
   "sourceHash": "40d02a5b665326665f8a3cb31ee6cd5014af64d7dddd2c52144e2988883a0bad",
-  "contentHash": "f157b41f6d270f5332d8779ea0f15a728c4c771b6c125537ce991b86e1407c1f",
-  "href": "items/18097-824945c5d236dc8b.html"
+  "contentHash": "9b4e8d503508133274b45258427a6488e26877fcc2392f704623f791d667c98b",
+  "href": "items/18097-824945c5d236dc8b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 17887,
@@ -21730,7 +21811,7 @@
  },
  {
   "adminYear": 2023,
-  "contentHash": "fc533c5e40532fa5ecce308ab9d6a95d172c8c5b9e6e45019f9393e808b03a92",
+  "contentHash": "3825ee6516197357ff652c5834734be2518aaa5fce89cd1d05d130818267a1d1",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24862-fe8a3a73e69aa3b0.html",
@@ -21740,13 +21821,15 @@
   "sourceHash": "ba94d2d46fb77317f4a4a65d1fcdc709302ea39c55e0def7f86a83348d5343f2",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 9번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "5af107351a061692bdcf44824d511acb61e590f4d04fe03e7f056fba1f37ecd9",
+  "contentHash": "6ced27cfb6d7ece61f4822b2fb3d6ca855257d4c39668089b3666c650b2a9ee4",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24863-a1294f7160002c60.html",
   "itemId": 24863,
   "month": 11,
@@ -21754,11 +21837,13 @@
   "sourceHash": "5b1cbf215ba3545fed703e6bbb856645fb8bd4475daeaa05bb7d875fc0d6984c",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 10번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "0b336b1ba43ebd9aa592b880229dbad2b7747045565a6af4b1924d10156accdb",
+  "contentHash": "8c144419c52d6b8a6afc2b29f108a31310d20b794807cfc16f80c7d796e6fdbb",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24864-a83331dad8a2d412.html",
@@ -21768,13 +21853,15 @@
   "sourceHash": "7c75bb8d60ede8e314b61c31ad18af73b810d40d0f74276ba0361c319e45533a",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 11번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "8789157e192fa980b77cb6cbf00df53c97b91e31fd2e88dd1b0ee30fa31c8d7c",
+  "contentHash": "38b66d655ffb3d0136fad60b934b05a4e01fc05b7ab983897f7cb8e0e7f7b2a7",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24865-5abb4e373e3bba48.html",
   "itemId": 24865,
   "month": 11,
@@ -21782,13 +21869,15 @@
   "sourceHash": "d06ffd016a8663226aee28cb9ac2ac70863c5f9f8f756bc901bc53da4fe043b1",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 12번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "7bfd5d34d2e502ae57f22d382a6acb015caa3a7399fecb19e07e4de7a5b15682",
+  "contentHash": "3df36cb90bad991ffbfa95941521d7d4682d43e3c36492686882dbaa131feecf",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24866-8319daa1e628d839.html",
   "itemId": 24866,
   "month": 11,
@@ -21796,13 +21885,15 @@
   "sourceHash": "e4d8d8d38f7722c5535d1ca7f90a1a390e231602f81da258562bc28fc61c5ac3",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 13번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "1c41849183e8debbe37ce4144328e114de7e0c5d6b71b2c35a211990b6e00332",
+  "contentHash": "e260509e469a40b2b01a398775ad7e0d541a5e3001a325f0f2066f72c151def8",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24867-d0b5b9938f0300c1.html",
   "itemId": 24867,
   "month": 11,
@@ -21810,11 +21901,13 @@
   "sourceHash": "23f8c5f5331cb7399e74b79c56d05760bf4be360e4ebe2e90312fa2eac6c5618",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 14번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "afa20f4aa967cd4e202b33fa4902de019a9e6550f617d6ac04942f2c818ce457",
+  "contentHash": "80573f43833cb2e351166994737366405db08c9835ea675eea83101d40aab0c0",
   "grade": 3,
   "graphStages": 0,
   "href": "items/24868-a28d8318e71718d5.html",
@@ -21824,13 +21917,15 @@
   "sourceHash": "647dc81c8a473bac3f4b62c2b0d3f8ef569670b92c453ec5c96946b1db230255",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 15번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "5e497d1b9e470765791f9b94ff1deb2a2f3b5b99711822899460c3fd959b5f22",
+  "contentHash": "04e3767ccaca7b31f08613584ef932b4ddaa092785c12823a427a418eaf19f66",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24873-0f4198d0146bcc88.html",
   "itemId": 24873,
   "month": 11,
@@ -21838,13 +21933,15 @@
   "sourceHash": "a7a9bec0e014d14c6ae94cc46efe0e911cd5a530bb6e3347e09a56343f1551f0",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 20번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "b5e50c6af90d18bbe5d61213a32e365f60fd9552db5a180a954546f8c001aadb",
+  "contentHash": "83f9d918a162a5fc2aa9564b5988445dcf39c1acc3e36f324b861e09e1cfe66e",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24874-70986dbf80a159aa.html",
   "itemId": 24874,
   "month": 11,
@@ -21852,13 +21949,15 @@
   "sourceHash": "38cc54268a4a590a1688cb9086789362cddc6f7727b857dad2f1289a3212114e",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 21번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "d27f1d3a434e16861b9350417b3bc779c4056a21001f17a63a8638d16863b97b",
+  "contentHash": "96cafb38ccffdf7b11163b7bfc49cfa2e7dbf1543ec3c34a7990753fb058dfb6",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24875-5599951ab4887345.html",
   "itemId": 24875,
   "month": 11,
@@ -21866,13 +21965,15 @@
   "sourceHash": "20d7022a67e578853fa3de0af1abf75459e197bbbe6a1d298b07152e73a343fc",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 공통 · 22번",
-  "track": "공통"
+  "track": "공통",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
-  "contentHash": "aff9eee75fbce96fb989a796c38b01c3cbbfdd39470ddd902f0bf0374dd7e432",
+  "contentHash": "5112c643abee8bebae420568641d054e1063e61807e4b873f740113ff6cd484f",
   "grade": 3,
-  "graphStages": 0,
+  "graphStages": 1,
   "href": "items/24881-95ebe8fdcf799641.html",
   "itemId": 24881,
   "month": 11,
@@ -21880,7 +21981,9 @@
   "sourceHash": "34a87da0b06b58250b2667e9d56c38fbea44584fbe4fead78163239aa9cbed51",
   "sourceKind": "csat",
   "sourceLabel": "2023년 시행 수능 · 2024학년도 · 기하 · 28번",
-  "track": "기하"
+  "track": "기하",
+  "board": true,
+  "solutionEdition": "KG-S27"
  },
  {
   "adminYear": 2023,
