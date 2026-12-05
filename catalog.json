@@ -3629,8 +3629,11 @@
   "number": 28,
   "track": "수학",
   "sourceHash": "e69a512a9da2bcda7d322549b54e251247ac147231905ea588708836ae102a24",
-  "contentHash": "0f1bc2143a78b341cb34f898cb76d0180f4cec372b1e004be0ddfff9ca27f4f8",
-  "href": "items/8435-2d71386e82b79649.html"
+  "contentHash": "8f83e1188b40ebf0c86b101c6763b7c94c45669a20d9f5696951e70c91bc5a2a",
+  "href": "items/8435-2d71386e82b79649.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8436,
@@ -3641,8 +3644,11 @@
   "number": 29,
   "track": "수학",
   "sourceHash": "f1752d390e72fa520c2845561e3e1a6d33001be2e6cff47140b6163280b312cc",
-  "contentHash": "a841e163fba1ce0842cfebcf0a04a3a9115d573473f8515f35e6264422013a0d",
-  "href": "items/8436-9edad0995515d36c.html"
+  "contentHash": "0411c2dac75fc3138dd1f98683600bc232bf7d640299d1e5986b996803d0b1b8",
+  "href": "items/8436-9edad0995515d36c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8437,
@@ -3653,8 +3659,11 @@
   "number": 30,
   "track": "수학",
   "sourceHash": "2ffe1ac8088a585ea9994c6fe8bb9c02e489635b4b477ea780c5e4c36c8d711c",
-  "contentHash": "e2ac3eb6a0b090efebd5468d3bcdd48d4ca76b9d2e3e4a712c3c3d4653fb6918",
-  "href": "items/8437-ab8478e6b7f7af17.html"
+  "contentHash": "b93d343f4e5e6c83c075e294ad3424b8ea0f9d11cc19b6eedf30263e6b2bd66f",
+  "href": "items/8437-ab8478e6b7f7af17.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8391,
@@ -3665,8 +3674,11 @@
   "number": 14,
   "track": "수학",
   "sourceHash": "053a5698dbff7261e936559baba75eadf119d95ec295a2aa58127c51671d9245",
-  "contentHash": "8e7302e9b5f14c2c4ca2bddd75536c41e7b258c8dc5e92435b57aa7827a58929",
-  "href": "items/8391-4b78cc2ce2cc7851.html"
+  "contentHash": "27d769487d5e10e9b423d41ca53b0edc5a6a03dfa25414149ed80142e5780a61",
+  "href": "items/8391-4b78cc2ce2cc7851.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8392,
@@ -3677,8 +3689,11 @@
   "number": 15,
   "track": "수학",
   "sourceHash": "d4b3476d4b1d25575dab674afaafc1967528f7277703ea7fb1787bd7b060d3a7",
-  "contentHash": "147320869fb26fda9a042839a045c519c25ea45c890a261172e0fdca090bf41b",
-  "href": "items/8392-49d67c89bb211b8d.html"
+  "contentHash": "9aa037ebadeca3998f1ed0a3f383b6daf3987338b3c018f5147ca4dbc034c2b5",
+  "href": "items/8392-49d67c89bb211b8d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8393,
@@ -3689,8 +3704,11 @@
   "number": 16,
   "track": "수학",
   "sourceHash": "273c994b6499e06f1a7222b4e3526b6671e9bcc83f73d68f348f997e40e9b4fc",
-  "contentHash": "823ec73f8ac354ee683441b3b9010ff072e5d3f2aa42cf1afcfb7ec632b797d2",
-  "href": "items/8393-ee9159c42a5c8342.html"
+  "contentHash": "62d6894b79c1f109b6ccd721ba35f785d8e5ce73ec10bf29b36f191383edfd16",
+  "href": "items/8393-ee9159c42a5c8342.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8394,
@@ -3701,8 +3719,11 @@
   "number": 17,
   "track": "수학",
   "sourceHash": "4687b581d32472cfb9137139c87e97a0f857a9e65cb4d903a6ae152f52e44121",
-  "contentHash": "2f24dd8a307938c895590076eadfaeb2ecd6ee94a328cf4a5afa5c2a82803530",
-  "href": "items/8394-f999b3ebeb74b1f6.html"
+  "contentHash": "1bdfc83afddd8e2ec65d99028b83104a631dec3febc8fd0c30ebfd60d28d0aec",
+  "href": "items/8394-f999b3ebeb74b1f6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8395,
@@ -3713,8 +3734,11 @@
   "number": 18,
   "track": "수학",
   "sourceHash": "7467b0672b8576101b9fd489135b8c377406a30e820671bc07cbec5b1867293f",
-  "contentHash": "e99a6156eb5468e6a80e47bc705a3c22fb4b1ae23fed03b469e588964ae884cf",
-  "href": "items/8395-b4bb2fc43e90b898.html"
+  "contentHash": "8a445e3debad96d053cc92a4f58f0e807fd0eedfc3932b068ea9737a1711e986",
+  "href": "items/8395-b4bb2fc43e90b898.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8396,
@@ -3725,8 +3749,11 @@
   "number": 19,
   "track": "수학",
   "sourceHash": "c762194b74872c2e6c92d7198e9ca403559497ce1fff18178248324ade5f9ae1",
-  "contentHash": "af5643f671f790261a02d20edc83412a0d337be4e4349882ca28298b442d8a13",
-  "href": "items/8396-b4799bccc6e0dbe7.html"
+  "contentHash": "eca1e69069674126587e811212c5cd4f79da4c3650617504840c79872088d4b9",
+  "href": "items/8396-b4799bccc6e0dbe7.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8397,
@@ -3737,8 +3764,11 @@
   "number": 20,
   "track": "수학",
   "sourceHash": "7487cf9d9f27ab0465f70ee52afdf4f455c555cb8b6dc02e5fe05ef534f3831e",
-  "contentHash": "63cae197dcb7d7037fd5e388fc2ef316c8d10475696be410fb8d52887bcfcac2",
-  "href": "items/8397-75058edc0fc26193.html"
+  "contentHash": "1f558b07a756f96dd5963c3a2acab644f05009a37b22aae7201fd620740c587f",
+  "href": "items/8397-75058edc0fc26193.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8398,
@@ -3749,8 +3779,11 @@
   "number": 21,
   "track": "수학",
   "sourceHash": "3bde691c58a7a823c1591c4e72726cdbea4816977995cf2efe3d8fe64d02fae6",
-  "contentHash": "1b6d02edf582f907d7c5e8b82ace98ea04fdf5915bc6a65d774be536a04943fa",
-  "href": "items/8398-5a4eab1ee3ef0da0.html"
+  "contentHash": "7ec2c0a2bf3034836b0c053bbe2a69ed1b360ac522cfc4d6dbce8a346c2b4bea",
+  "href": "items/8398-5a4eab1ee3ef0da0.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8403,
@@ -3761,8 +3794,11 @@
   "number": 26,
   "track": "수학",
   "sourceHash": "75b07f0fd627941285e327b868cd1ed0b0296e84b35479e3c35346969d8bfe4a",
-  "contentHash": "90b99d8e36f3c05194b4293f224064eafc53d497e0929042ed973483050d26ad",
-  "href": "items/8403-a8f57fe88b19ba33.html"
+  "contentHash": "b4a9092e45bac87fbb97a6abe27549ce58a48c14395798328b707dcd1a9a4417",
+  "href": "items/8403-a8f57fe88b19ba33.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8404,
@@ -3773,8 +3809,11 @@
   "number": 27,
   "track": "수학",
   "sourceHash": "39d02d9663c69f91579fb3d7d57ae8a6473f6511971462c46cfeea57815cae1d",
-  "contentHash": "0eda8d2b277db60684fbc16c1cc760a13c0e026f7e320cff3e5e051c480dd011",
-  "href": "items/8404-957c1d66c23897db.html"
+  "contentHash": "f234c4d153908d81176dde2f938e31400cb073ae1900f85400fde1bf9caa5c6b",
+  "href": "items/8404-957c1d66c23897db.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8405,
@@ -3785,8 +3824,11 @@
   "number": 28,
   "track": "수학",
   "sourceHash": "ff4a23f83cf3d490063646434dcbfead200126a9d8032906dfe0ba362e1dd230",
-  "contentHash": "f2e060c6c9ed7f017600aa6fc13aa05ff63a358dd03df201e651db8b70193693",
-  "href": "items/8405-e3d020060e085479.html"
+  "contentHash": "025dd2079d1da9451c40115f5b112ef4d6677417c9224906ee6aa2aae0bdfb3e",
+  "href": "items/8405-e3d020060e085479.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8406,
@@ -3797,8 +3839,11 @@
   "number": 29,
   "track": "수학",
   "sourceHash": "974890c622a3400a8fbb47afca4834b2bad8f14179abef7537bd67f9c1c1e85d",
-  "contentHash": "a0a84e280571451b7beaeb68bf6e99c120511cb040b72217a3220475f76b287e",
-  "href": "items/8406-220b48eb57d0fff0.html"
+  "contentHash": "e331e1135072198e25201e1a589959e7ab465e73e786aae753edc08d79900236",
+  "href": "items/8406-220b48eb57d0fff0.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8407,
@@ -3809,8 +3854,11 @@
   "number": 30,
   "track": "수학",
   "sourceHash": "d3e3ee5c4a33d4ec475ecc7742767a2df204533023488789ff4fdcb173fd5c43",
-  "contentHash": "ef36445a7f1aa5a8a674da1cc47e4ff4a0186822626d291a10626fd1b6e49e03",
-  "href": "items/8407-d78553ed7c659f7c.html"
+  "contentHash": "9aab786af54fb6e7a6aa4868e330bfd14d3da93d162b51141ef0c9399cc23520",
+  "href": "items/8407-d78553ed7c659f7c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8361,
@@ -3821,8 +3869,11 @@
   "number": 14,
   "track": "수학",
   "sourceHash": "6b1c50988d3d6667061e5d7809c743acb0987ca23fea832fe011f5d2ba02ef90",
-  "contentHash": "037784d44eae2d60bdf919bb6871c4fb53791e1973e6002d52929b44f510d303",
-  "href": "items/8361-fe957a1788dbc170.html"
+  "contentHash": "87ef6510c18c7f4a9125875c7a5fa2ca92c82cb4c50164b7b2292f964ba8aa9f",
+  "href": "items/8361-fe957a1788dbc170.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8362,
@@ -3833,8 +3884,11 @@
   "number": 15,
   "track": "수학",
   "sourceHash": "79efb72188b847e19938b3035fb52a7012c4fc9fdddd3fc443d3942d7a1e919c",
-  "contentHash": "6f7cfb8cf1c48e2bd32f70bc4e7866b9cc20a0679d1cfab47e7f2a02432db7df",
-  "href": "items/8362-0f2a0f658c75e981.html"
+  "contentHash": "c230b9133f4c4ba05999bfdf5acb2b95f7aeb1c3af7721ffa60d85f286cf117a",
+  "href": "items/8362-0f2a0f658c75e981.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8363,
@@ -3845,8 +3899,11 @@
   "number": 16,
   "track": "수학",
   "sourceHash": "2a0ec573bbbc0031bcb3042370dbdf7c1f0a4c21f9dbba17e873d41a606df7fb",
-  "contentHash": "15c3e74856ab0cda1f6e041ef2b7f8fff1c97c1ca29ceada556fc8a8ef864e2d",
-  "href": "items/8363-7ffcbec30d883795.html"
+  "contentHash": "3d0d981c613b944fb9d1d2cdc21ada2aadc3cc5ed105c437df6729229faed0d8",
+  "href": "items/8363-7ffcbec30d883795.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8364,
@@ -3857,8 +3914,11 @@
   "number": 17,
   "track": "수학",
   "sourceHash": "1e8c3125cd3df150e4f30007e4e49fe67a5db0b0a145414cef871c1a1c007f42",
-  "contentHash": "0a541f9a710647418ec6f8bf8990810ce19bc9f0e6d0881d5e034eb5a6d3a54f",
-  "href": "items/8364-968300cf0e020169.html"
+  "contentHash": "ff3f39158eddffcfe64e4b89d5423620cf5b379c30cc5a2e2a5a152dcba367c6",
+  "href": "items/8364-968300cf0e020169.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8365,
@@ -3869,8 +3929,11 @@
   "number": 18,
   "track": "수학",
   "sourceHash": "a3ba3ea1057bc30752c0501e734bc27722c68428be5cdfa436b79c78b4d529e0",
-  "contentHash": "0d6c2acb21744c9982996530c46a13880f1355bb4afd42e1198edb250e36c024",
-  "href": "items/8365-8de53c4d8043c589.html"
+  "contentHash": "c5aae2db0c62fb6c848603623fd5e97ba2694c70296bfc18c1f02fff4661391f",
+  "href": "items/8365-8de53c4d8043c589.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8366,
@@ -3881,8 +3944,11 @@
   "number": 19,
   "track": "수학",
   "sourceHash": "c53f7a81d5158105ef920d84a2168d6817c8bbb25eef52a1f66189c39a8b5b9c",
-  "contentHash": "565eb333a75bcbfcde53e1268b1d6555204316af8146cc2d3306885fabf396fe",
-  "href": "items/8366-d61a2129e06af8a8.html"
+  "contentHash": "15056ed0dd7df7592de35c190ace3cb58893cb9ce11fc7ee3773294f6b2f103f",
+  "href": "items/8366-d61a2129e06af8a8.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8367,
@@ -3893,8 +3959,11 @@
   "number": 20,
   "track": "수학",
   "sourceHash": "d39e4f780f2ada09ad99bd108bc87a279fe1443825a357e3c8f669dd59678fc0",
-  "contentHash": "73c7b45dd97da5e1eca325749915d6639e70383568d844485b5be5cd2060674a",
-  "href": "items/8367-9234fc4b0819a0ff.html"
+  "contentHash": "8ce01f0a891155aaf6257c5b9815eb31c4ef88634d39651bfc47e818db52dd9f",
+  "href": "items/8367-9234fc4b0819a0ff.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8368,
@@ -3905,8 +3974,11 @@
   "number": 21,
   "track": "수학",
   "sourceHash": "fbdae2b62eed71c1f60061b7e3a60f9be241f0cb291ec91df254a4ea163a6bf2",
-  "contentHash": "99868142edf9f75a01251632862f8111fa4cd42b327f931b499bd9d8ad7f1093",
-  "href": "items/8368-09149566a808a0e2.html"
+  "contentHash": "189fbd8e678c29c5f8b7294ddbf50ff7d519b2a648178cf7068810269493d882",
+  "href": "items/8368-09149566a808a0e2.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8373,
@@ -3917,8 +3989,11 @@
   "number": 26,
   "track": "수학",
   "sourceHash": "5165324b8391374ac2c205244c1b8cbb357e7f3d3dceafbed0bce7e666bb9a9d",
-  "contentHash": "e7b6a4b343de9d92b28af76a23741ebf198dbe47f4144b307a1732f15272cf4a",
-  "href": "items/8373-bbd1dc8260b3439e.html"
+  "contentHash": "6644fda9aba073a9194497b308785f20f13383d114edbc44f66ca5aa7239da64",
+  "href": "items/8373-bbd1dc8260b3439e.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8374,
@@ -3929,8 +4004,11 @@
   "number": 27,
   "track": "수학",
   "sourceHash": "c463c2c8966de3a86b5f27748091da9a998a4c4dbbc2af538f315d9593117cd2",
-  "contentHash": "c5435ce4a7a55352cd74f36bfc088af8e4c014ec37a1457eb7d203d560af4a00",
-  "href": "items/8374-01a70b110950eb57.html"
+  "contentHash": "6ea010f810ce0b3f5eaf46945f93978b9b727e3b198c731df9dc0f3ad029fa6b",
+  "href": "items/8374-01a70b110950eb57.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8375,
@@ -3941,8 +4019,11 @@
   "number": 28,
   "track": "수학",
   "sourceHash": "5230394e3c178d0463fcefc1c96bf1b8b2cfbbcab2bc020341cc4cb642afc8c5",
-  "contentHash": "0857632f6bb5ae09c4e707ef4176402126a6597e3c81ca712c8aa903975cfe7e",
-  "href": "items/8375-5e84ffa260d4f321.html"
+  "contentHash": "f17c2ff5fd9c16f209a372749e49f1ccb44f34525df05232c9f5c9794178d22c",
+  "href": "items/8375-5e84ffa260d4f321.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8376,
@@ -3953,8 +4034,11 @@
   "number": 29,
   "track": "수학",
   "sourceHash": "bf71feea2ea487dfcf35ee7eddfd344dc2c1bd365a9dd723d11fe9758b206c7c",
-  "contentHash": "6007e281795a32a6455775ee11698fa9dc46c6d727a60be74a33f46904859947",
-  "href": "items/8376-caeec043c1027e65.html"
+  "contentHash": "b7b95818041ed5c8bd5565171d3e852292f60fd82bb604024cd6d51684d63193",
+  "href": "items/8376-caeec043c1027e65.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8377,
@@ -3965,8 +4049,11 @@
   "number": 30,
   "track": "수학",
   "sourceHash": "415fb9ea0bd3f7aeaedab19aea5d23bb2b4860f7d842d6f18ff80f249804c150",
-  "contentHash": "925446201797cc299be89a0832f09c96a27a0918af73f5f1b8316b8649749852",
-  "href": "items/8377-402cec2b686d2be4.html"
+  "contentHash": "208763c5d109067c758f871e67dcec854fc99577560a00be7548f97d9c74b81f",
+  "href": "items/8377-402cec2b686d2be4.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8215,
@@ -3977,8 +4064,11 @@
   "number": 18,
   "track": "수학",
   "sourceHash": "adb4b7dd731e5378277325cffc3d63f31d698bb5ababd8ff5119835d6851527d",
-  "contentHash": "38ac7fd6fb1c02341c89bc8a8e269283c390bc07606599bfccca95c46d54c1d4",
-  "href": "items/8215-a2c4f8d2952e1285.html"
+  "contentHash": "e2fb41f31c6ce6f51f9b6297d2e1826a431a9004167dd82b2a4c09d5c3c9b652",
+  "href": "items/8215-a2c4f8d2952e1285.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8216,
@@ -3989,8 +4079,11 @@
   "number": 19,
   "track": "수학",
   "sourceHash": "a5a4019d5beeba4925515bbf2754fbad6169cf4f2a698e01ec8cf8747ce7ce10",
-  "contentHash": "456e1df89b7d557a58125202b601c42a4c2d4271d2bf0b51f860e4aa899b0039",
-  "href": "items/8216-3b99ccc28175ec9d.html"
+  "contentHash": "5cb7a60abcd21762c5610d52291ae16226e11476f8298b2e4434d3c572f9b953",
+  "href": "items/8216-3b99ccc28175ec9d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8217,
@@ -4001,8 +4094,11 @@
   "number": 20,
   "track": "수학",
   "sourceHash": "62218a2da5e95fc467a3778c9660cd97a0da58eeeb0e24798b3fd5042178c96a",
-  "contentHash": "116ee920c855fe5f3962f7afd88c418eeef61025e968e2aebfa8e2c113fa422e",
-  "href": "items/8217-a86f9141e2aa51f6.html"
+  "contentHash": "64e6447348baa8e412fef45e98e5e37243309b934bb52c12356601c68e47e556",
+  "href": "items/8217-a86f9141e2aa51f6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8218,
@@ -4013,8 +4109,11 @@
   "number": 21,
   "track": "수학",
   "sourceHash": "410c8dcfd7359537026b0b105cd7561e585d96cddd1cf0ff46943ae89d13ad96",
-  "contentHash": "feb7ded2137aaa06b6b664332cb28f825470b7ca9c3a227d33afbd8493887941",
-  "href": "items/8218-ed1ce736d8be012a.html"
+  "contentHash": "385aef3e6fe940cd957a930fb9e9f8942078a49a96398c2e41bd641afe03d85d",
+  "href": "items/8218-ed1ce736d8be012a.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8223,
@@ -4025,8 +4124,11 @@
   "number": 26,
   "track": "수학",
   "sourceHash": "8f8e88b9b39ecf802a95c9ae615e6a46bcb1346944614b493e9bf59bff0b905d",
-  "contentHash": "e31fedf015d758af42a5354a50c419b21f6cdbcd3740560c1d9c4f44517b5bec",
-  "href": "items/8223-1018056e34ac3b3b.html"
+  "contentHash": "c0f6e8ac0c776c734f2c73f6b9eee4dabb4968f2ee4296d6bdf15416c7b19e05",
+  "href": "items/8223-1018056e34ac3b3b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8224,
@@ -4037,8 +4139,11 @@
   "number": 27,
   "track": "수학",
   "sourceHash": "c6e00f8138b6272449d51c270f0cc7fe5588085645594bf26f91124d66b37de7",
-  "contentHash": "518d3d1cea1b56e86e5b31307edafdfbf69e24fd8d7762c7af2c8f48a4866004",
-  "href": "items/8224-8c247bd5dd8ded14.html"
+  "contentHash": "02c973036d93a40be2dc2ca5e21ddb413ce598be8e566730175c115699252164",
+  "href": "items/8224-8c247bd5dd8ded14.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8225,
@@ -4049,8 +4154,11 @@
   "number": 28,
   "track": "수학",
   "sourceHash": "195ad7133f45f99a81e97044123edb907c5711eef701983479c4f543380e27ad",
-  "contentHash": "b0a5af39debd17a817bd4ee208826a0e6fd032768625b4a2bbea8a5f39a2e550",
-  "href": "items/8225-7af57eded1024ffa.html"
+  "contentHash": "af7dac582d59fa87362177cd75bbcf6780feab173f79eec84466550b33b04e91",
+  "href": "items/8225-7af57eded1024ffa.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8226,
@@ -4061,8 +4169,11 @@
   "number": 29,
   "track": "수학",
   "sourceHash": "334256f57a6ee58a82b0db387ab9a50cda074ec49cba8aa92b8243522ea59226",
-  "contentHash": "42f04d071ee1762123aad78c0f1180cf431936ee07a76374aa1ad91b7be5063a",
-  "href": "items/8226-e3b037e277c4f148.html"
+  "contentHash": "b287bc40ce57fc44c8fb4d36be105e1fe84480f3d2ac81053319989e27f816a4",
+  "href": "items/8226-e3b037e277c4f148.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8227,
@@ -4073,8 +4184,11 @@
   "number": 30,
   "track": "수학",
   "sourceHash": "06aae342f376b834f6c6c598e903f44c566d828a2630a3d5127373aa8590b6b2",
-  "contentHash": "0d732b817acfadb29bb1299a4c9bb4b9f8e3a868347d61bb2b53b60fe4995528",
-  "href": "items/8227-6644ef27ef5c4b45.html"
+  "contentHash": "b68e086add9ff2b0a6df98b6a6be7262dfff085a7f1f7566aa39b04cef482a58",
+  "href": "items/8227-6644ef27ef5c4b45.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8301,
@@ -4085,8 +4199,11 @@
   "number": 14,
   "track": "수학",
   "sourceHash": "73d902d78b03b9b2c18adab8d52fd0f908b5657571f8b300ebbcd6405d243da2",
-  "contentHash": "0917726d4b2a8a1666f6d7e293863e8a67fffb63ab7f47312401c14b9046744f",
-  "href": "items/8301-d2a4861b82addfd5.html"
+  "contentHash": "9f41da5e8c8b8b4cf1ec2592f349780d0a314d3fbdd3aea1ca18ed18c39cdec8",
+  "href": "items/8301-d2a4861b82addfd5.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8302,
@@ -4097,8 +4214,11 @@
   "number": 15,
   "track": "수학",
   "sourceHash": "d0bcca380626efe1a0be06f86e673e4f40351e27e65be945297b1f7fcc15d2c4",
-  "contentHash": "71efd179f905de1f9df7f36e1246a557c7d8921c82efb9d545deca477b8ff95d",
-  "href": "items/8302-05fea964f8ffa5be.html"
+  "contentHash": "077bab380080c89a63cb42a9ad8fa3a2fd47a810a2eb3ce6c9b22be5c550eb59",
+  "href": "items/8302-05fea964f8ffa5be.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8303,
@@ -4109,8 +4229,11 @@
   "number": 16,
   "track": "수학",
   "sourceHash": "86845353ba3fe1b9fa9406be16c30b4303bb63bc8df4b9f26d087488d6814928",
-  "contentHash": "d1b0c9502dab69535754ed8df486fd20e99dd75dcb0951a273e4e3d892fa12e0",
-  "href": "items/8303-e5d6a793461243bc.html"
+  "contentHash": "8b290431259f050b2be3faa429f1938a9dc1cc3c39228933c46a6715322da206",
+  "href": "items/8303-e5d6a793461243bc.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8304,
@@ -4121,8 +4244,11 @@
   "number": 17,
   "track": "수학",
   "sourceHash": "3131619b4bcf76b048828209b0a5659216d2575f4e6012fcafdcab2f0aeb32b3",
-  "contentHash": "4b1437848acfbc72811b0e2ba7f1d881dfce13f6c53496e4508141de2ea66533",
-  "href": "items/8304-b785dc9b86cedf8f.html"
+  "contentHash": "495793abbdd05d1358a8d05bee1114405cc19a392dc7258682cf5e29c6f95fd8",
+  "href": "items/8304-b785dc9b86cedf8f.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8305,
@@ -4133,8 +4259,11 @@
   "number": 18,
   "track": "수학",
   "sourceHash": "5ee29f159685217704e7324eb238eb41497177431b2e0fc822fc802ce3e3f7ac",
-  "contentHash": "5fd97e396c545bd0065f33bbbf1a5be415730bde023ca6f47f721425792b0864",
-  "href": "items/8305-a812420c0ed75297.html"
+  "contentHash": "6e1b175248c84c38581edeac73a9e1db90a6e26d6eed93aa2074811ad7ca53d2",
+  "href": "items/8305-a812420c0ed75297.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8306,
@@ -4145,8 +4274,11 @@
   "number": 19,
   "track": "수학",
   "sourceHash": "09a86f4d7a6ee5fa804cb460b2bbca60a1754b8cd6916ac960860f2c701e30d4",
-  "contentHash": "8673f2f95e2a68b1daf9ff0dcb9aea58cd4632a86d2752fc5ff20eb522521a4a",
-  "href": "items/8306-17220b93165bb2f3.html"
+  "contentHash": "c5fbb84cb1bdd3dd4e2fbd8d28f2d92f4550df74e2fe3d920d69269236b2f5f2",
+  "href": "items/8306-17220b93165bb2f3.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8307,
@@ -4157,8 +4289,11 @@
   "number": 20,
   "track": "수학",
   "sourceHash": "cf6dd63515f6298becf6d62353785155cfc8f484df4e467ffda727e36d96e912",
-  "contentHash": "0f79812e4885f77965a97d2e8209fab0507e1fc01eb19eb8cd786a67b6a988bc",
-  "href": "items/8307-e9fd73d9e3fced06.html"
+  "contentHash": "f18d6d46a2835a2ce3706b3b7acdfe603182a88cdbb6c10b83f20cc64f206180",
+  "href": "items/8307-e9fd73d9e3fced06.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8308,
@@ -4169,8 +4304,11 @@
   "number": 21,
   "track": "수학",
   "sourceHash": "6af84d624bb54213284304352df2bf7b18feb31dcf91297d113d3cc73974442a",
-  "contentHash": "39e1e488ce57964536dc55869755cf0931c1e8a43023d1895132e9ba8352868f",
-  "href": "items/8308-da85275731653240.html"
+  "contentHash": "8336e98f5cda282bbccdd60086a4f25d82f7cdbeab4c4e933a5958eb63f5de86",
+  "href": "items/8308-da85275731653240.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8313,
@@ -4181,8 +4319,11 @@
   "number": 26,
   "track": "수학",
   "sourceHash": "532fc9eea3a07cbfb41f46b290ff4ebb34d1d02fafe851481ba79dad1737d08f",
-  "contentHash": "dfe4c9890e8abadb580df62b9e140b322d75d079725e62ad2c75f62b0fef7ed8",
-  "href": "items/8313-27189931324af098.html"
+  "contentHash": "1546935893e7d1fea60c427b0da06dace5b19ca91862f420d1eb260f0d5a1bfc",
+  "href": "items/8313-27189931324af098.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8314,
@@ -4193,8 +4334,11 @@
   "number": 27,
   "track": "수학",
   "sourceHash": "b0f709724c6f07dd6689fc8422c77abe8ce8c3341eba851fe4ca9d8446cf0d1f",
-  "contentHash": "9958a03e076d64413ec7b66819d00e44b113483aa00abe8b49ac971c9038c394",
-  "href": "items/8314-452d6ab9d9ea9e8c.html"
+  "contentHash": "1bd75fa13a7130f9840e251df5de2218a6fb75c08eef973696bc9bcb58b6dd6e",
+  "href": "items/8314-452d6ab9d9ea9e8c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 8315,
@@ -4205,8 +4349,11 @@
   "number": 28,
   "track": "수학",
   "sourceHash": "1f8f4bd8d7073692fa3d56c4a4279d3526da36958deae174af683837a3f2b441",
-  "contentHash": "574c6d26ee6306d360a3410ddd7e486ab436a134366333c0c7a4a74601d38835",
-  "href": "items/8315-4231d148db3cbc91.html"
+  "contentHash": "d6901476514526a19fc04b4e38b0d5b026b4deddeaef178a46e6bb24b9c783d2",
+  "href": "items/8315-4231d148db3cbc91.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8316,
@@ -4217,8 +4364,11 @@
   "number": 29,
   "track": "수학",
   "sourceHash": "40d19272316573eed81c9b3f887cba884c2b54ebfceb57ef5769c3449719e8e9",
-  "contentHash": "7010c0fa6edf5e2401a0a02283861fdad40cc472419349f756fc1b07a902fb33",
-  "href": "items/8316-8e759ef31dd39bca.html"
+  "contentHash": "6794ea428c570c7f6e58ff3778ed59356b0e3497b232096c8d7f9eb834d380af",
+  "href": "items/8316-8e759ef31dd39bca.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8317,
@@ -4229,8 +4379,11 @@
   "number": 30,
   "track": "수학",
   "sourceHash": "2b11a368c55ca0caa1d78f31f9cdaaf735195ea94753b4301baff3609c21ae77",
-  "contentHash": "8c2a8408be8206e4efa61f03778fbb3eb4feb5bbd2249cb68e760c5dc5ab5d3d",
-  "href": "items/8317-fa39a6baa43f3dce.html"
+  "contentHash": "c82dcdfae7b5ed3cb385685eff9cb8a6aeb1088395a82614eaa1ba251c924ef0",
+  "href": "items/8317-fa39a6baa43f3dce.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 2
  },
  {
   "itemId": 8271,
@@ -4241,8 +4394,11 @@
   "number": 14,
   "track": "수학",
   "sourceHash": "d4499dc010f011084ecf0f62cf144d3c61228f623b0b38c4fcea50542e857159",
-  "contentHash": "25ebdea0b342060bf1eecf7a6205afb72987a5494d08b0b27b2957e189424b67",
-  "href": "items/8271-fdab8197e55ecabb.html"
+  "contentHash": "72065a381c8bb0a17e5ffe901a5d6445a5f7acd9085b21e899619221b9b77519",
+  "href": "items/8271-fdab8197e55ecabb.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8272,
@@ -4253,8 +4409,11 @@
   "number": 15,
   "track": "수학",
   "sourceHash": "8b2395d2277994aa7cf6437180afa8d6bd3279c809f126766124e637a1d53393",
-  "contentHash": "a5e6b2a90aa8bfdc9a0b6e693919bb7211c4bec8b7e34fc47088a738009d5e1e",
-  "href": "items/8272-6509c218f39a5582.html"
+  "contentHash": "caf5ca73770155dcc14e8ac0953e77c80691abd65a43c61acfa6f2f64cfbc7e6",
+  "href": "items/8272-6509c218f39a5582.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8273,
@@ -21743,8 +21902,11 @@
   "number": 14,
   "track": "수학",
   "sourceHash": "d47b3a93678f8cc0c6d89aae3a0a19765850e38ec447106f1c2b5b4820ed3d7e",
-  "contentHash": "5749b65d763c319f7f302c94a75b0d5f98bb5e2cac68c29ae6a4be71863fc01f",
-  "href": "items/8211-a0db734bb028501c.html"
+  "contentHash": "84fc0b90c986eb0c6316438b3235730fe27b5ecf07f6bd05b8edfeb9f0ff87d8",
+  "href": "items/8211-a0db734bb028501c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8212,
@@ -21755,8 +21917,11 @@
   "number": 15,
   "track": "수학",
   "sourceHash": "aae0ab3dd7fac406dca2c72ed974be161bb5486d70aba253322a3210e5a229c7",
-  "contentHash": "8cbf164abc9d9278ec8449dc5f302fa93c86695044c9301a071541c913ae7eb6",
-  "href": "items/8212-ba7a84efa9e5df3b.html"
+  "contentHash": "f12def5426478b434ce8c7e37b1abbbedd60922dc0ad834f034bce01026491a1",
+  "href": "items/8212-ba7a84efa9e5df3b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8213,
@@ -21767,8 +21932,11 @@
   "number": 16,
   "track": "수학",
   "sourceHash": "0d58ac5f3a9ea75b6b2ced6a2e881bdb95735a216562b18232be52193df87d9d",
-  "contentHash": "2e3333f2f102be2cac799a1db5e38fbb7c98e680d79c86563d668862b9b65096",
-  "href": "items/8213-b14bd39cbdf164be.html"
+  "contentHash": "92f570971c060ec59e6c34049fc5d7898e84eb021ce6eea148bf8a285f03f8ed",
+  "href": "items/8213-b14bd39cbdf164be.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8214,
@@ -21779,8 +21947,11 @@
   "number": 17,
   "track": "수학",
   "sourceHash": "18de2120c001d96ed3865027ed6e2ce060a9c16c7cff37251d49f881ae2fcda5",
-  "contentHash": "e26f55d0b532c2ccd74493995c709cc438b09dc7ab833a02ce461ab93c101526",
-  "href": "items/8214-d1b175d4b1bc1494.html"
+  "contentHash": "34b74aacf0643aee42656f697660be971a1348e59ed22011dead0942e00c4588",
+  "href": "items/8214-d1b175d4b1bc1494.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 8331,
