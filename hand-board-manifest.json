@@ -10636,25 +10636,9 @@
   "audit": "pass"
  },
  {
-  "href": "items/17345-5aca3032b2e5ee26.html",
-  "sourceHash": "bd7dee51202c69c8a930ea0615d00390b259e6d69c63f86838e098ba99e7f949",
-  "boardId": "17345",
-  "edition": "KG-S27",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
   "href": "items/17346-47ef099f2962c89f.html",
   "sourceHash": "5252ac61f64dc77f329a9391505aee2a2c5b9099cfbd838590c6e478a9bbef37",
   "boardId": "17346",
-  "edition": "KG-S27",
-  "hadInteractiveGraph": false,
-  "audit": "pass"
- },
- {
-  "href": "items/17347-357549a76b7364b1.html",
-  "sourceHash": "82ebff257c0320c215d441ed73a22b9cd96845a08e5e772417d751cf88006aab",
-  "boardId": "17347",
   "edition": "KG-S27",
   "hadInteractiveGraph": false,
   "audit": "pass"
@@ -10751,6 +10735,22 @@
   "href": "items/17407-ed6b7e00851f27fd.html",
   "sourceHash": "3834683b38f59e367dce790fef125adde11741b7275c66e68469e4a42aafc876",
   "boardId": "17407",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "items/17345-5aca3032b2e5ee26.html",
+  "sourceHash": "bd7dee51202c69c8a930ea0615d00390b259e6d69c63f86838e098ba99e7f949",
+  "boardId": "17345",
+  "edition": "KG-S27",
+  "hadInteractiveGraph": false,
+  "audit": "pass"
+ },
+ {
+  "href": "items/17347-357549a76b7364b1.html",
+  "sourceHash": "82ebff257c0320c215d441ed73a22b9cd96845a08e5e772417d751cf88006aab",
+  "boardId": "17347",
   "edition": "KG-S27",
   "hadInteractiveGraph": false,
   "audit": "pass"
