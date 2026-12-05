@@ -18203,8 +18203,11 @@
   "number": 17,
   "track": "수리나형",
   "sourceHash": "4f83627ac077d3788b8a6f33e4d5ef8b7e1b54c4474215b88233ce06f5e4100c",
-  "contentHash": "19ad0edfaa2415bd597bbee262588e68c474e4bae34205517a9b3340a08c430e",
-  "href": "items/16772-ccd4f017ce8714c2.html"
+  "contentHash": "fb27f43568c6afa90485743f28a8b442173620a0e8047209934d3f138246209b",
+  "href": "items/16772-ccd4f017ce8714c2.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16653,
@@ -18230,8 +18233,11 @@
   "number": 18,
   "track": "수리나형",
   "sourceHash": "6ef3fdec9b49e59b92fd4ff7685ecc47a81358606c1b3b22e4dcfbf69b1a1c1e",
-  "contentHash": "766b8c1e5be11fb6c68c047765e17f9995d2eb1e801d230268d2df0429e13bd9",
-  "href": "items/16773-dfbb11f3a8e85607.html"
+  "contentHash": "c73068c3d99869f222dd9eb138926e12351b30e6d73afeef6c2f3dedd738bb7e",
+  "href": "items/16773-dfbb11f3a8e85607.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16654,
@@ -18257,8 +18263,11 @@
   "number": 19,
   "track": "수리나형",
   "sourceHash": "6b00db60290847c17c9403ff4e5ff444ccbac6057f6bf9e54bc7beb1a02b0ac2",
-  "contentHash": "d4b99202e4b789eefbdc9f99d5def04b350385b1e648efc2ecb74f76c829e82e",
-  "href": "items/16774-a764c6c10693bbc6.html"
+  "contentHash": "fb6775cb6189255a9e0cdc829979a7cdd11d2d08fb5ff7ffce7dff973c2b66c3",
+  "href": "items/16774-a764c6c10693bbc6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16655,
@@ -18284,8 +18293,11 @@
   "number": 20,
   "track": "수리나형",
   "sourceHash": "c26a946b84954bcddd13309ce531d72a4a6b52a190c0accd97f78b26e2585d2d",
-  "contentHash": "efb7b24f04ec0917e94501e0e1b5fc04a70570f35339b71883c41d128a29376f",
-  "href": "items/16775-7f598daaab75e8c2.html"
+  "contentHash": "ee7d90fe51a8e4047c473642a17c7fbb3d2fbf00874e6f3bac38b0696165fd52",
+  "href": "items/16775-7f598daaab75e8c2.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16656,
@@ -18311,8 +18323,11 @@
   "number": 21,
   "track": "수리나형",
   "sourceHash": "4c358765dcb0362a76d40d05f8fb02f8a3ae6887e8a9fb2ad890198307deb374",
-  "contentHash": "0b22f615700bddba7ba1b5ee74fac73caaf5d411c16944fe9c663e445cbcedbf",
-  "href": "items/16776-32f6772b0117af00.html"
+  "contentHash": "8f78deb83460e68d47f5dfa9de012f4c66ae85c6194769186405e2e473aa4b9f",
+  "href": "items/16776-32f6772b0117af00.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16661,
@@ -18338,8 +18353,11 @@
   "number": 26,
   "track": "수리나형",
   "sourceHash": "432b7571372f01c111e786153ad10aaa2c0e7184cc622cc846a532d57964a791",
-  "contentHash": "7f27c59ac4540ba5f381d85cacb34f3014696297da1a11c1a1df644905ec9ef5",
-  "href": "items/16781-c114e50623edcfcf.html"
+  "contentHash": "7ad36434dd08520afc50b7c68c0aad45eeaaca855f04aaf0c1c5a0d39f90299b",
+  "href": "items/16781-c114e50623edcfcf.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16662,
@@ -18365,8 +18383,11 @@
   "number": 27,
   "track": "수리나형",
   "sourceHash": "2bfebd0f2f4f3609ac49e479100001f5bcfd465890b9d5c40d56f3336ae08d9f",
-  "contentHash": "f1b965f2c936fdc9f123112547878a2793cf22a4b343796c180c2de7d4a97a3a",
-  "href": "items/16782-cace93ca9341bad2.html"
+  "contentHash": "fc65a09e01abfd7c1aeb39b76d249a8d5e0a8bc974de4d3c5e4d8d140ceef0b1",
+  "href": "items/16782-cace93ca9341bad2.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16663,
@@ -18392,8 +18413,11 @@
   "number": 28,
   "track": "수리나형",
   "sourceHash": "556c11a25c3b2a3a1cec8d0608a640ee5eeaae538f75b97b71d524e04e7e67d5",
-  "contentHash": "d5fed4dc23d5de73c0385186674775d66dcb58f6b0e98b79abd3db35a6d86bb3",
-  "href": "items/16783-9618bc6bab1a2c5f.html"
+  "contentHash": "56aa82a2f1328787f3408193f89245865cb5b7878693701d9759782b495ab5f5",
+  "href": "items/16783-9618bc6bab1a2c5f.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16664,
@@ -18419,8 +18443,11 @@
   "number": 29,
   "track": "수리나형",
   "sourceHash": "23f9ea67c7db06df97c6de78ae54455c95356375e9eb9af3a7f77c72984a2336",
-  "contentHash": "615430d93d0784b77f639185ed33d75748cb0f1e2dd69d0f097c56488823d3e4",
-  "href": "items/16784-9c076d400159db4e.html"
+  "contentHash": "ab5988670d41e1fc7b965cdc7a57942ca966525a6b4bfe62b8c73af33ee790a3",
+  "href": "items/16784-9c076d400159db4e.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16665,
@@ -18446,8 +18473,11 @@
   "number": 30,
   "track": "수리나형",
   "sourceHash": "27cafb880d309d93f0c6a4a28cc86f96129db600cdad5afdcee946e715f05c82",
-  "contentHash": "82954ecc5340bf3eb8c3b5f7486e2f1c083bb89ff08f332f2bbb1f7fbd7b3dc2",
-  "href": "items/16785-057d2e764b15ebe1.html"
+  "contentHash": "b19b2012d90b689690f24662c94deff1833c6cb19c2ba9415576880dfa4408e0",
+  "href": "items/16785-057d2e764b15ebe1.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16208,
@@ -18458,8 +18488,11 @@
   "number": 16,
   "track": "수리가형",
   "sourceHash": "f0e83fb68ce1aa79166994e401dee1f6837c3c5e1a752e6be37217d6858b5082",
-  "contentHash": "eb425475344a360958d49c56a596cb3b67982b52217a76cf2d95b3eac663cac9",
-  "href": "items/16208-c5588ca12e304d96.html"
+  "contentHash": "0f3603233130522ab0a35cb08d38b68bc9dc3086028587b6e5bd90cfc489f327",
+  "href": "items/16208-c5588ca12e304d96.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16358,
@@ -18470,8 +18503,11 @@
   "number": 16,
   "track": "수리나형",
   "sourceHash": "19c5bf5f1ff737234493e5cd72c19c3ee3156873b22c2a40a9c6fbb796657c15",
-  "contentHash": "445d3299c79dc11b8a40df03d1a0e601971b3784c2bc054e54a5ea1bc2e977ba",
-  "href": "items/16358-1629206f7ccc5a56.html"
+  "contentHash": "8eed1b94c9648a238edf87f464fd80ae2d314c036da908192722c6f58d20ee27",
+  "href": "items/16358-1629206f7ccc5a56.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16209,
@@ -18482,8 +18518,11 @@
   "number": 17,
   "track": "수리가형",
   "sourceHash": "a33259a8a593e46b41d6ad75fcc7e6c9703a643a4379add8dd00580ccc82a856",
-  "contentHash": "3cc87d75c1684f24a9f8ccee2c80f071260a10ab8598cb383578d584353ba36c",
-  "href": "items/16209-a2e9a25df19f503c.html"
+  "contentHash": "6510f575d9a1a334eba279c82a59856ba13b4f9a14c624c601c2851c99ed7b58",
+  "href": "items/16209-a2e9a25df19f503c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16359,
@@ -18494,8 +18533,11 @@
   "number": 17,
   "track": "수리나형",
   "sourceHash": "811741616be68f8bf5e7627ee81d3d7598ca44797b9a6c58de677f44538e544d",
-  "contentHash": "390eb3b1c84f3dbaeb9725eca7baa8024d6fd77cbaba521f6a2d44c319758829",
-  "href": "items/16359-2d6f2f4850f5d0f7.html"
+  "contentHash": "f953908840235223a04511b831d595e9a7c45f6fd437d6f55976ce24892be630",
+  "href": "items/16359-2d6f2f4850f5d0f7.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16210,
@@ -18506,8 +18548,11 @@
   "number": 18,
   "track": "수리가형",
   "sourceHash": "8f773b08720872bc43b47ad999f0120cb58df5d9b160f076a5ef0107b5657ecc",
-  "contentHash": "b3970c1324f793e43a222c484aea3099e1d94f5b0242b6552f778083e99c2874",
-  "href": "items/16210-6caf7b2967dbcea7.html"
+  "contentHash": "6ca52fade31644eb0db03d22bf67abfa6e944f2e166d8a515935e403b97b1cf5",
+  "href": "items/16210-6caf7b2967dbcea7.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16360,
@@ -18518,8 +18563,11 @@
   "number": 18,
   "track": "수리나형",
   "sourceHash": "65548dee0ead41e726eeaff7d7851d786f8fd37f804da458bb5ea5787281414d",
-  "contentHash": "41a264f8fd30850958e80a2fb7af3ec9161969ab2a94cce0b8d90c1855efc7a4",
-  "href": "items/16360-cd3593afb2867751.html"
+  "contentHash": "0ff6b3803b2b6003337ea0433838ce5e5cfe9a1daa6735388c0d71eb23b4928e",
+  "href": "items/16360-cd3593afb2867751.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16211,
@@ -18530,8 +18578,11 @@
   "number": 19,
   "track": "수리가형",
   "sourceHash": "29e2c9e82c34a64435a83a036ed63f63d806ceea419637d2f1505159de7375bb",
-  "contentHash": "43f4928b4dac5f5e7abe61753a01ed9d47744d8b527fdc78d7036f08f92266a1",
-  "href": "items/16211-c5a6f16767acacdb.html"
+  "contentHash": "bf3f380f88377aea6df9e4ac017e2f022b95f7fea888d4f9fe2a5b399f091008",
+  "href": "items/16211-c5a6f16767acacdb.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16361,
@@ -18542,8 +18593,11 @@
   "number": 19,
   "track": "수리나형",
   "sourceHash": "62132f4163646741d80f6f7d761ec733669f8323f5251670ef73653ca58952fe",
-  "contentHash": "9e7957ac8c4891a1b1c991e5747e0cce30614b8973d5318123c7922b77197526",
-  "href": "items/16361-56845a729d788140.html"
+  "contentHash": "d8b23ac3638b06330aaad11993dabe88c0c5af9ba61bcffd78f9afb22d30692d",
+  "href": "items/16361-56845a729d788140.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16212,
@@ -18554,8 +18608,11 @@
   "number": 20,
   "track": "수리가형",
   "sourceHash": "4b0ad805a84018a3b63ecbc4ff90c427259ef53180ce54750ee4192a2637dde8",
-  "contentHash": "f9f98ff828c4a0510e7ac2ebdd4e511f0899a69e779ea8ab9255a6c5522bfbab",
-  "href": "items/16212-e57acb0640a83644.html"
+  "contentHash": "09c4f7264d835fb3e93fe95ad1fb158e82320b435a16889adab5287280f75126",
+  "href": "items/16212-e57acb0640a83644.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16362,
@@ -18566,8 +18623,11 @@
   "number": 20,
   "track": "수리나형",
   "sourceHash": "cac9a06d9e240830178142411cb1aae523de3e3fb2d459c7c9d8b3b05e74155e",
-  "contentHash": "d9c34c6857597f6cff14a9f9f22af106bb5985fd25b8a58280a0fdb86a3ac5b5",
-  "href": "items/16362-23ab0f67f1ea0793.html"
+  "contentHash": "953bd09c20b9aa8f61742761cc9eb8f1a656d654c12d9bd729bacfa78d0632b8",
+  "href": "items/16362-23ab0f67f1ea0793.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16213,
@@ -18578,8 +18638,11 @@
   "number": 21,
   "track": "수리가형",
   "sourceHash": "c6193ec8ce9f4723df108c3bce5019c0b682e64257600ed6ec27aded17cd4fa2",
-  "contentHash": "1c3ad05490e2fbf2e4fc44062d5ba57c8763c39040d3b26faa68b38d6914f003",
-  "href": "items/16213-139c4a656c4cbfa1.html"
+  "contentHash": "f44763606e63210b94c93b1d8561e4ec3cfa6bdbd13bfec7835f8a69f2b27564",
+  "href": "items/16213-139c4a656c4cbfa1.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16363,
@@ -18590,8 +18653,11 @@
   "number": 21,
   "track": "수리나형",
   "sourceHash": "12a9bbbeb8ea14417574401a2290049921f8a2c33d89bed927454db216560d2d",
-  "contentHash": "98ec9462e3e7c7bee7f8367c0dafd17ab314f22bd7880c461622233c61a40218",
-  "href": "items/16363-8dcdaaee1161ee45.html"
+  "contentHash": "5e135d4a6e9b66a6e85fed3c723998fc7913a2a445d760d612d2476cb4e6e7cc",
+  "href": "items/16363-8dcdaaee1161ee45.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16218,
@@ -18602,8 +18668,11 @@
   "number": 26,
   "track": "수리가형",
   "sourceHash": "9c7b9ff85b5cbf6f855aa97b7b1841f00805d99527e7d56f09a934135b1c5ad6",
-  "contentHash": "226dbba59bc84cd737f9ca56ee65a8ada4a9e5a94fab44c1be7242a134c63cf8",
-  "href": "items/16218-f7b4779e36482fd6.html"
+  "contentHash": "ad805875c6e9109ac7023678cd2c8026999537e2b2af0661d3d1973a09dd71eb",
+  "href": "items/16218-f7b4779e36482fd6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16368,
@@ -18614,8 +18683,11 @@
   "number": 26,
   "track": "수리나형",
   "sourceHash": "ea85e8495100db78e81d9cb7112550fa9f29b2c64142a32d4bee782a1c56be96",
-  "contentHash": "e1a27c264b53a38ca05d9fb4924a76306472643c9c56eb6fc28fb23654b0f808",
-  "href": "items/16368-2935617e487fbf4a.html"
+  "contentHash": "af4514c622fe5912545d9b8961331e33091b1083a7bfb5f0448953a6b4132126",
+  "href": "items/16368-2935617e487fbf4a.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16219,
@@ -18626,8 +18698,11 @@
   "number": 27,
   "track": "수리가형",
   "sourceHash": "8388e32fd4f58a264400c1408d5d1e8c9396986420269fdff389ffe27bd3823f",
-  "contentHash": "56d341d8a50475d736a4043196f013d581616a7e51100209a2c1f72a57211e35",
-  "href": "items/16219-635ee91b2effd431.html"
+  "contentHash": "bd36a85f4b9e86b6662f1f9c8ad71ca4cf9f3f595eb35f346a2d31020fb2ea87",
+  "href": "items/16219-635ee91b2effd431.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16369,
@@ -18638,8 +18713,11 @@
   "number": 27,
   "track": "수리나형",
   "sourceHash": "d648aa16321638eb39baeb1d007677dfa1d73b231e1431dfd679414780c75b61",
-  "contentHash": "332da8adca7cd21040a5d37378a44a74dad14104642abfcc7efc17a63dbdc146",
-  "href": "items/16369-49be2f14176c3a61.html"
+  "contentHash": "d1d8e423bc9c30a92a4872d02c1274aa3c077caac2fea21e723b29ee87b6e452",
+  "href": "items/16369-49be2f14176c3a61.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16220,
@@ -18650,8 +18728,11 @@
   "number": 28,
   "track": "수리가형",
   "sourceHash": "a3ab6c796611e551dab9c1a87fd6f749719f890cec017ee44e48b0232347934a",
-  "contentHash": "fd5c1c4c1abe61b7b4a9884bea69011f28df6fd0acec983fab1a27c48a898314",
-  "href": "items/16220-cfa2a82ae43f2bff.html"
+  "contentHash": "f94fd9b744c36293eccec3993ffe1b879083a65d83f1f2d0f6ab13c2d413fb98",
+  "href": "items/16220-cfa2a82ae43f2bff.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16370,
@@ -18662,8 +18743,11 @@
   "number": 28,
   "track": "수리나형",
   "sourceHash": "2bb26c9390784298798d918ffe4612eb16e44641e3e65384558c8cd313b3af94",
-  "contentHash": "38dd061dd6cf71afe0d5ff6fa3875eefc797d5bddf1b4e83c746fae4a307774e",
-  "href": "items/16370-cbb8aa842aba3c08.html"
+  "contentHash": "1d71c7017049a271ffefc7a24a7d0e832b2ec9b6a11ebcdf5ea405193778edb8",
+  "href": "items/16370-cbb8aa842aba3c08.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16221,
@@ -18674,8 +18758,11 @@
   "number": 29,
   "track": "수리가형",
   "sourceHash": "2e2022afbfe2c6db2bb51d05a3ccac93073f805e9d7ea71c12d208e631990aca",
-  "contentHash": "b93cbfd398212291598a30394b2e09c1f2a945c115fab86752c842e5d3e66998",
-  "href": "items/16221-a840629db1fd3a55.html"
+  "contentHash": "850dcc0cbc0ddba7bb3ef97132d6c7cbf382c6c4ff9ff8b052aba1c6ec53d74f",
+  "href": "items/16221-a840629db1fd3a55.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16371,
@@ -18686,8 +18773,11 @@
   "number": 29,
   "track": "수리나형",
   "sourceHash": "793c5b7e1814477e109ea79d971cc44262f445283db8c737db134d807b8888d2",
-  "contentHash": "81faffdbf5a231169b0e6c5f5b5c59e6dcb0c2d8c070171d8135c65d85369b20",
-  "href": "items/16371-6c8e88edba9f5162.html"
+  "contentHash": "a4e9690c8623603179dd74bd158d4c7474efefe64a947b7d729372c330fd0cc8",
+  "href": "items/16371-6c8e88edba9f5162.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16222,
@@ -18698,8 +18788,11 @@
   "number": 30,
   "track": "수리가형",
   "sourceHash": "aa78a03d3cd6d5fd47499b77a9e19e5647feaf4d8f4f52cf00ad99a6368991e9",
-  "contentHash": "0d280c5455de056be442c5e35863bc8cf9f17eb0097fa30f5b158e2ef294063b",
-  "href": "items/16222-0ffe44a7c002d7c6.html"
+  "contentHash": "efbf0cf425875dbbf9951d39b0b2a7756b6eac5fd060a7f856c29a4cd907f945",
+  "href": "items/16222-0ffe44a7c002d7c6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16372,
@@ -18710,8 +18803,11 @@
   "number": 30,
   "track": "수리나형",
   "sourceHash": "94cc9d12bd280d3893c3e39710358a7f3e0b6c9c8817b1db9fe1a22ac5e7f842",
-  "contentHash": "53f15ddd1dd9b52f4c106f350603a79607d9dcecf5eff19a48f6738e93b6051c",
-  "href": "items/16372-2a7f1853c930dd4c.html"
+  "contentHash": "81785dbacd2fdbd8f7009d9db320b757aeed7b84438cd241a4e0f0cb59390864",
+  "href": "items/16372-2a7f1853c930dd4c.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16534,
@@ -19082,8 +19178,11 @@
   "number": 14,
   "track": "수리가형",
   "sourceHash": "9f3b817a655ec14817bf60cbd7420eb95cbcf6659b80b2e6532222ea47488576",
-  "contentHash": "65c158ee4f8b3f77a1682fbd38a7b57ab8d4702abc31b7706e807f305775d706",
-  "href": "items/16326-c2b09005ab26fff2.html"
+  "contentHash": "2d13160265a2488a20b7339dad2771f4c55e9d9f48ef2f124c1fa6eb4115afa8",
+  "href": "items/16326-c2b09005ab26fff2.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16474,
@@ -19094,8 +19193,11 @@
   "number": 14,
   "track": "수리나형",
   "sourceHash": "f4a7d6819a3e7b0cfaba98a7764264ac1e42144228ec06442d43efe058b1a240",
-  "contentHash": "11b1f3f2e72e32baaeceac2d05e2491fcb2d44b6f7302a6ab3634b6eb9fecf87",
-  "href": "items/16474-0edf76772c83e0ff.html"
+  "contentHash": "6e4737567f969a0d8fac716657b3c8e2175cd052de703b22a3c61a0c171df271",
+  "href": "items/16474-0edf76772c83e0ff.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16327,
@@ -19106,8 +19208,11 @@
   "number": 15,
   "track": "수리가형",
   "sourceHash": "4e111d95c14f073366b77dc9e989b76615ea544c2a73c36e809a8b340145b223",
-  "contentHash": "7989f8dfba37fcbebb7d54b467a38b1376dd3d38b5bbb99f5334dd8c7f83d0a6",
-  "href": "items/16327-06d7bb6e350c4f68.html"
+  "contentHash": "123bd9212044f3695fb817f7e70b669f3d30b61d6ba263e14119e4ccbd0b9771",
+  "href": "items/16327-06d7bb6e350c4f68.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16475,
@@ -19118,8 +19223,11 @@
   "number": 15,
   "track": "수리나형",
   "sourceHash": "6a6378fa165bda4734f62f6df3d7348466decd8df6d9888489110925f93c6c06",
-  "contentHash": "74b693ea86c7bbacf562676582d95eda358ca6ae33592d7e895c4384f5d86923",
-  "href": "items/16475-173e40e3cfc4a05b.html"
+  "contentHash": "fdcfceb71e08f537dc032d88b137bd6b2ec65f2aef19deba39f47bcf49d35a5a",
+  "href": "items/16475-173e40e3cfc4a05b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16328,
@@ -19130,8 +19238,11 @@
   "number": 16,
   "track": "수리가형",
   "sourceHash": "f4c78ad72eeba73808ca0b826e9dd5cea3cf4b0b0b29e34189b3823d2e08ec96",
-  "contentHash": "3516ee2dfe99eafe09aff1463d21213b088370113391cdf9575a987fac2fa956",
-  "href": "items/16328-463a9124e04d4d85.html"
+  "contentHash": "87e5a28c551b66f430bed3914080150f5e3e5eb313a63dee10a6baa85d431aad",
+  "href": "items/16328-463a9124e04d4d85.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16476,
@@ -19142,8 +19253,11 @@
   "number": 16,
   "track": "수리나형",
   "sourceHash": "e95ae1996c94f0c53f41b1ddbd4b91f5663335bf5b7f70396706b816017a385e",
-  "contentHash": "9564a0c9baa7b98d9eacb9600ea2e8de416b99998aaa8a50cfc31324947023ee",
-  "href": "items/16476-83987f6f81716704.html"
+  "contentHash": "ec268f3cbf612c51c6b9257591b464d55997ae049460153f1f390dcfbcd4944e",
+  "href": "items/16476-83987f6f81716704.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16329,
@@ -19154,8 +19268,11 @@
   "number": 17,
   "track": "수리가형",
   "sourceHash": "c296b1ec8054dd1107fc2f437fff7771e0c15f082c227c45d47c594028e43cee",
-  "contentHash": "f25495679cd340dec25d02e21b0546cea3e44b55bcfe2eb812062c9092fc7df8",
-  "href": "items/16329-22f713cb4677b733.html"
+  "contentHash": "4220289f1ba29a826047883966f2436f1094a80eb36b0197611d4b380e2c2a2a",
+  "href": "items/16329-22f713cb4677b733.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16477,
@@ -19166,8 +19283,11 @@
   "number": 17,
   "track": "수리나형",
   "sourceHash": "3376de687c95c7e4fe2253030b017af570b851283df351e657f63f7d58317123",
-  "contentHash": "e2052fa60daa4d433aa24eab06b14b9c3cf087528380c2672d23b39eb575fce6",
-  "href": "items/16477-2e4d59380ced6612.html"
+  "contentHash": "d20a9f49c6343ee1512d118d6eb40dd7ebb4c9b0c7cdbd2581765ea73867ce13",
+  "href": "items/16477-2e4d59380ced6612.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16330,
@@ -19178,8 +19298,11 @@
   "number": 18,
   "track": "수리가형",
   "sourceHash": "78c95f5097925c6ccd06b9d6aa882262ccccdf2c6a443d99d46e3b27e9175cd4",
-  "contentHash": "713ecf1be84082c95fa5ad3cad2cf4dbdc8f0693938a509ef7abf43b3a65f098",
-  "href": "items/16330-107ab3e6e35fdae1.html"
+  "contentHash": "4c9cf0427fada056e6bc591429ceb4ece472ce7a8b4c8de98c3582ef6de06b82",
+  "href": "items/16330-107ab3e6e35fdae1.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16478,
@@ -19190,8 +19313,11 @@
   "number": 18,
   "track": "수리나형",
   "sourceHash": "4d0ee62fc65ee4659056ff4b0b50f63ba1392c06142016ef97e7de41c59108ae",
-  "contentHash": "49cce25ba7f9efa7e6d4ba0e2b81e58dff2611f4b59b5cef50cda76ac01be24b",
-  "href": "items/16478-df5071aa8baaec2f.html"
+  "contentHash": "d232ecbb4cdbabe190c0e4624b0ea0b87bf69a9899e339ec16d2f6e975ae394f",
+  "href": "items/16478-df5071aa8baaec2f.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16331,
@@ -19202,8 +19328,11 @@
   "number": 19,
   "track": "수리가형",
   "sourceHash": "ae3f990eaf6547747c7b563e7e444db3cd1ae87f23500bda027c3c22f58acab0",
-  "contentHash": "4a042b1f222527185772cf681257c6432713e2d309acf7729f30aacb4b281671",
-  "href": "items/16331-2cf5b773669539be.html"
+  "contentHash": "659a91ee8259702c909e5f025abed57a12acf3ff0c385c6f1dbbc48abef53938",
+  "href": "items/16331-2cf5b773669539be.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16479,
@@ -19214,8 +19343,11 @@
   "number": 19,
   "track": "수리나형",
   "sourceHash": "734f036940f69c00522dd42578b33cb2ea818286b98efdead12d4d62d062851a",
-  "contentHash": "aa457ae3a0dfe5f6cf04bcb68086a959e64e671b3176c4e66027a70d263a44c0",
-  "href": "items/16479-318dc26865b2c146.html"
+  "contentHash": "ee3fb0e2b30b49e3a659f6ce05f0ad04d8e60403a4984b60a37590301bacdea8",
+  "href": "items/16479-318dc26865b2c146.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16332,
@@ -19226,8 +19358,11 @@
   "number": 20,
   "track": "수리가형",
   "sourceHash": "ab19caab3d6ff8dbe5798f5bfcba3d084eb8c981abd59ecc1e5dc0d80b08cd3e",
-  "contentHash": "066538df03204861172b1e13ecee61f078e72df390041d8ab4843d9451753715",
-  "href": "items/16332-eb82c7cf1cdbc83b.html"
+  "contentHash": "9204c84ab37501fe9c0e894eec717225fea16703fa60df40db326cd24848440c",
+  "href": "items/16332-eb82c7cf1cdbc83b.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16480,
@@ -19238,8 +19373,11 @@
   "number": 20,
   "track": "수리나형",
   "sourceHash": "d6aea96b1fbe2bbdecc7ed870c5220284fa3b838a3acecea90a82ad0826fc2c5",
-  "contentHash": "da8aeae74056ddb009b6fae8013541efb2c6079c0c2c46ce1d33ee162f0052c9",
-  "href": "items/16480-4e85b749adcaabe6.html"
+  "contentHash": "8e09cf347c508968dd3f2e8f4420f6eb9123b94d8c60d2ed49dc1b99bc2ab8c9",
+  "href": "items/16480-4e85b749adcaabe6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16333,
@@ -19250,8 +19388,11 @@
   "number": 21,
   "track": "수리가형",
   "sourceHash": "a8db4585118fbdb610a64b3fccdc7326e46d19a5d990321e6d27a4582829fa80",
-  "contentHash": "f800ee9bda06737c07ace6dd983fcd7bcd7aacd7c71b34a444013386c1cd04af",
-  "href": "items/16333-7eb4e14ff9eee7e0.html"
+  "contentHash": "9b00e3fdb8bd5a20e749733e8f1f51418294f9f445b2371d1195bbff3bca8f4f",
+  "href": "items/16333-7eb4e14ff9eee7e0.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16481,
@@ -19262,8 +19403,11 @@
   "number": 21,
   "track": "수리나형",
   "sourceHash": "4f405f5141cba46e7a268267844ca760b8e39b1c347c3da3f2edd35efd09c718",
-  "contentHash": "dfa0ad059d685b29be4914c9af46c35f0ecb0c9aab2a7ee2454aca6c9e81a832",
-  "href": "items/16481-6df113020140a753.html"
+  "contentHash": "823c9b2773cd7432c53ff409ed60d7a44e92597dd3a7258ac27d5f4c7d46ed16",
+  "href": "items/16481-6df113020140a753.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16338,
@@ -19274,8 +19418,11 @@
   "number": 26,
   "track": "수리가형",
   "sourceHash": "1ad007d24d71abd32d48dcf51f8d0cdf274073b25c279e3a016f99e832d84575",
-  "contentHash": "fc390e83c49ffbb486577bb3004d3060546a9556a8000d168958a0d32cece8fd",
-  "href": "items/16338-5dc3dd2c5d37acbe.html"
+  "contentHash": "a297fd5fc4a06fcd54588c77029e6a2017c7560eec694a5cdca86073782ccd37",
+  "href": "items/16338-5dc3dd2c5d37acbe.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16486,
@@ -19298,8 +19445,11 @@
   "number": 27,
   "track": "수리가형",
   "sourceHash": "b702e959396f8fd777af8fc4f7e7dedab67a8c16812d7190f71cb5d2a01473bc",
-  "contentHash": "84c90998aa426773d5fb947b1cfc9015ef9831f10628d97c453073c550f2503d",
-  "href": "items/16339-c78f26e71fac9249.html"
+  "contentHash": "de8df110a696d88a49fb32d9aca6bd70f6f70fabfd8150a4d4a55197f11cd384",
+  "href": "items/16339-c78f26e71fac9249.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16487,
@@ -19322,8 +19472,11 @@
   "number": 28,
   "track": "수리가형",
   "sourceHash": "fdf599b0e28ed59126999bfcbad7fce7570acc18c7693c6c84e56a22fb4eea06",
-  "contentHash": "3a73e045257af86b8033ae266a44641fb614f4f6f0ac2af7619f286b9ea4f46c",
-  "href": "items/16340-e3a0470f45a939e6.html"
+  "contentHash": "f84d53208e9c2ab748112f1683d9e1dce78c53e29b031d6717712c1e0561ec5a",
+  "href": "items/16340-e3a0470f45a939e6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 1
  },
  {
   "itemId": 16488,
@@ -19346,8 +19499,11 @@
   "number": 29,
   "track": "수리가형",
   "sourceHash": "9f657d955faf89e29b7f0097ae1fef202ef416c540b38df5e2fc047eed71d00c",
-  "contentHash": "951dea180b5975baa5d9fc08fa3b4e42795ef7c6fd0210e1310d638f46587ae0",
-  "href": "items/16341-1db45b1de285d046.html"
+  "contentHash": "8673df281deb8a1aec14d09a8829f1313e706ff81388b33b5a3a1ebd0af0e495",
+  "href": "items/16341-1db45b1de285d046.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16489,
@@ -19370,8 +19526,11 @@
   "number": 30,
   "track": "수리가형",
   "sourceHash": "6d7953788d8e563ee5b5e2b6a46eac2a2ba8b54f33ffcdc874f82723d2ccc9c2",
-  "contentHash": "2e02f812484886d106c5f0e3f2f6971f88909d6cfbe993a97286846fc6e288d5",
-  "href": "items/16342-3782595918ac78dc.html"
+  "contentHash": "250e7d525f796d13df6546666feb01bd369c1da4499e7b052b9a2fbbd2f654de",
+  "href": "items/16342-3782595918ac78dc.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16490,
@@ -21272,8 +21431,11 @@
   "number": 14,
   "track": "수리가형",
   "sourceHash": "d7968f935731243218f969c92005b942df582b5ff3509f2ad29926a024687740",
-  "contentHash": "7e9a934809709013cbcfd1ed7cdd43e99758acb8240bdfba156495db74c1aeda",
-  "href": "items/16206-aeaaf3e2158ffea6.html"
+  "contentHash": "365aeaf47fdbef44aa2dfbab70f2878446c0d05294343ee462def9b8418417e3",
+  "href": "items/16206-aeaaf3e2158ffea6.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16356,
@@ -21284,8 +21446,11 @@
   "number": 14,
   "track": "수리나형",
   "sourceHash": "f4cf51ec002ca2e3d9eccae9e766e696908c5b5d34261caf9e7a73738cf43476",
-  "contentHash": "f7aa30af06b1d689a3227cfc06363638615e5709a06b3f693501297c5e3d773b",
-  "href": "items/16356-d89e62fc21dbce9d.html"
+  "contentHash": "5e90ab748ec1f07f2c2f2dfc596930563056c676a752405caed1a3658408e815",
+  "href": "items/16356-d89e62fc21dbce9d.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16207,
@@ -21296,8 +21461,11 @@
   "number": 15,
   "track": "수리가형",
   "sourceHash": "dee6fab5ee3f32d22b2d20ce43293efd23c1e60959c353f825ae27397f4144b3",
-  "contentHash": "21e4d49b8329be27f321d7df3b0615d357171c5e30a28e020b5672a6edfa64e2",
-  "href": "items/16207-60c5e44beb98db27.html"
+  "contentHash": "8a3439e3c5cac4d6101a4c815bb989dba6726f08bb3661ed67603493322fdc87",
+  "href": "items/16207-60c5e44beb98db27.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16357,
@@ -21308,8 +21476,11 @@
   "number": 15,
   "track": "수리나형",
   "sourceHash": "86c278ec343f5db923de2b54db6aa095473cc4d3039f4877e3a9aad605a41224",
-  "contentHash": "dc3b962e0bdb35e6cb502bb0dabfe6cd73ef4b2b791933a81c963d37e60c2a26",
-  "href": "items/16357-943a0ee4855d4784.html"
+  "contentHash": "713a11de0f6bf20af90dfa46b937abb425558ce2033052126e2e35d686f4518a",
+  "href": "items/16357-943a0ee4855d4784.html",
+  "board": true,
+  "solutionEdition": "KG-S27",
+  "graphStages": 0
  },
  {
   "itemId": 16619,
